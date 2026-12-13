@@ -64,6 +64,7 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
     <nav id="gnav">
       <a href="#services">サービス</a>
       <a href="#strengths">強み</a>
+      <a href="#cases">支援事例</a>
       <a href="#achievements">実績</a>
       <a href="#profile">代表紹介</a>
       <a href="#flow">ご相談の流れ</a>
@@ -77,44 +78,50 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
 <main id="top">
 
 <style>
-.hero{padding:0;background:#fff}
-.hero .in{display:grid;grid-template-columns:1fr 1fr;min-height:620px}
-.hero .txt{display:flex;flex-direction:column;justify-content:center;padding:72px 56px 72px max(24px,calc((100vw - 1140px)/2 + 24px))}
-.hero .eyebrow{display:inline-block;align-self:flex-start;background:var(--navy);color:#fff;font-size:13.5px;font-weight:500;padding:6px 14px;letter-spacing:.1em}
-.hero h1{font-size:clamp(36px,4.1vw,56px);font-family:"Shippori Mincho B1",serif;font-weight:700;line-height:1.35;color:var(--navy);margin:26px 0 24px;letter-spacing:.02em}
+.hero{padding:0;position:relative;background:var(--navy)}
+.hero .bg{position:absolute;inset:0;background:url(img/hero-team.jpg) 70% 30%/cover no-repeat}
+.hero .in{position:relative;max-width:1240px;margin:0 auto;padding:88px 24px;min-height:640px;display:flex;align-items:center}
+.hero .card{background:#fff;max-width:660px;padding:52px 56px 48px;position:relative;box-shadow:0 30px 60px rgba(10,25,50,.25);animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .card:before{content:"";position:absolute;left:0;top:0;width:100%;height:6px;background:var(--yellow)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero .eyebrow{font-family:Jost,sans-serif;font-size:12.5px;font-weight:500;letter-spacing:.2em;color:var(--blue);text-transform:uppercase}
+.hero .sub{font-size:14.5px;font-weight:700;color:var(--navy);margin-top:6px;letter-spacing:.08em}
+.hero h1{font-family:"Shippori Mincho B1",serif;font-size:clamp(34px,3.4vw,46px);font-weight:700;line-height:1.38;color:var(--navy);margin:22px 0 20px;letter-spacing:.03em}
 .hero h1 .nw{white-space:nowrap}
-.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--yellow) 62%,var(--yellow) 94%,transparent 94%)}
-.hero .lead{font-size:16px;line-height:2;color:var(--sub)}
-.hero .btns{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
-.hero .ph{background:url(img/hero-team.jpg) 62% 30%/cover no-repeat;position:relative}
-.hero .ph:before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:var(--yellow)}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%,var(--yellow) 64%,var(--yellow) 92%,transparent 92%)}
+.hero .lead{font-size:15.5px;line-height:2;color:var(--sub)}
+.hero .btns{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.hero .btns .btn{padding-left:24px;padding-right:24px}
 .stats{background:var(--navy);color:#fff;padding:0}
 .stats .in{display:grid;grid-template-columns:repeat(4,1fr);max-width:1140px;margin:0 auto;padding:0 24px}
 .stats .s{padding:30px 0 32px 28px;border-left:1px solid rgba(255,255,255,.16)}
 .stats .s:first-child{border-left:0;padding-left:0}
-.stats .n{font-size:48px;line-height:1;color:#fff}
+.stats .n{font-size:46px;line-height:1;color:#fff}
 .stats .n small{font-family:"Noto Sans JP";font-size:14px;font-weight:700;color:var(--yellow);margin-left:6px}
 .stats .l{font-size:13px;color:rgba(255,255,255,.8);margin-top:10px}
 @media(max-width:900px){
-  .hero .in{grid-template-columns:1fr;min-height:0}
-  .hero .ph{height:260px;order:-1}
-  .hero .ph:before{width:auto;height:8px;top:auto;right:0}
-  .hero .txt{padding:36px 18px 44px}
-  .hero h1{font-size:33px;margin:18px 0}
+  .hero{background:#fff}
+  .hero .bg{position:relative;height:280px;background-position:65% 30%}
+  .hero .in{padding:0 14px 36px;min-height:0;display:block}
+  .hero .card{margin-top:-60px;padding:32px 22px 28px;box-shadow:0 16px 36px rgba(10,25,50,.16)}
+  .hero h1{font-size:31px;margin:16px 0}
   .hero h1 .nw{white-space:normal}
-  .hero .lead{font-size:15px}
+  .hero .lead{font-size:14.5px}
   .hero .btns{flex-direction:column}
   .stats .in{grid-template-columns:1fr 1fr;padding:0 18px}
   .stats .s{padding:22px 0 22px 16px}
   .stats .s:nth-child(odd){border-left:0;padding-left:0}
   .stats .s:nth-child(n+3){border-top:1px solid rgba(255,255,255,.16)}
-  .stats .n{font-size:38px}
+  .stats .n{font-size:36px}
 }
+@media (prefers-reduced-motion:reduce){.hero .card{animation:none}}
 </style>
 <section class="hero" aria-label="トップ">
+  <div class="bg" role="img" aria-label="成果を喜び合うチーム"></div>
   <div class="in">
-    <div class="txt">
-      <p class="eyebrow">中小企業の新しい挑戦を応援します。</p>
+    <div class="card">
+      <p class="eyebrow">Nozomi Consulting</p>
+      <p class="sub">中小企業の新しい挑戦を応援します。</p>
       <h1><span class="nw">新しい商品・<br class="sp">サービスを、</span><br><em>“売れる事業”</em>に。</h1>
       <p class="lead">新規事業・新商品の立ち上げから、営業・販促まで。<br class="pc">アイデアが事業として形になるまで伴走します。</p>
       <div class="btns">
@@ -122,14 +129,13 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
         <a class="btn ol" href="#seminar">セミナー・研修のご依頼</a>
       </div>
     </div>
-    <div class="ph" role="img" aria-label="成果を喜び合うチーム"></div>
   </div>
 </section>
 <div class="stats">
   <div class="in">
+    <div class="s"><div class="n num">1,700<small>社</small></div><div class="l">これまでの支援企業数</div></div>
     <div class="s"><div class="n num">200<small>件以上</small></div><div class="l">年間の起業・経営相談</div></div>
     <div class="s"><div class="n num">100<small>回以上</small></div><div class="l">セミナー・研修の登壇</div></div>
-    <div class="s"><div class="n num">50<small>団体以上</small></div><div class="l">自治体・支援機関・大学・企業</div></div>
     <div class="s"><div class="n num">15<small>億円以上</small></div><div class="l">資金調達支援（累計）</div></div>
   </div>
 </div>
@@ -256,9 +262,47 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
   <div class="wrap">
     <div class="hd"><span class="en">Strengths</span><h2>のぞみコンサルティングの強み</h2></div>
     <div class="sgrid">
-      <div class="sg"><span class="n num">01</span><h3>営業・マーケティングの<br class="pc">実務経験</h3><p>中小企業の経営者向けの法人営業・マーケティングに9年間携わり、3,000人を超える社長と向き合ってきました。形のないサービスを売ってきた経験から、魅力が伝わる売り方を考えます。</p></div>
+      <div class="sg"><span class="n num">01</span><h3>営業・マーケティングの<br class="pc">実務経験</h3><p>前職で、中小企業の経営者向けの法人営業とマーケティングに9年間携わり、3,000人を超える社長と向き合ってきました。営業では契約社数1位で社長賞。形のないサービスを売ってきた経験が、支援の土台です。</p></div>
       <div class="sg"><span class="n num">02</span><h3>アイデアを<br class="pc">「伝わる計画」にする</h3><p>アイデアだけで終わらせず、第三者に響く事業計画書やプレゼン資料に落とし込みます。融資やビジネスプランコンテストなど、事業の必要性を伝える場面で、数多くの実績があります。</p></div>
       <div class="sg"><span class="n num">03</span><h3>計画で終わらず、<br class="pc">実行まで</h3><p>計画をつくって終わりではなく、実行まで伴走します。弁護士・弁理士・税理士・社労士などの専門家や企業とのネットワークを活かし、事業の成長に必要な相手をおつなぎします。</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cases{background:#fff}
+.clist{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.case{border:1px solid var(--line);display:flex;flex-direction:column}
+.case .top{background:var(--bg);padding:22px 26px}
+.case .tag{font-size:12.5px;font-weight:700;color:var(--blue)}
+.case h3{font-family:"Shippori Mincho B1",serif;font-size:19px;font-weight:700;color:var(--navy);line-height:1.55;margin-top:6px}
+.case .body{padding:20px 26px 26px;flex:1;display:flex;flex-direction:column}
+.case dt{font-size:12.5px;font-weight:700;color:var(--sub);margin-top:12px}
+.case dt:first-child{margin-top:0}
+.case dd{font-size:14px;margin-top:2px}
+.case .res{margin-top:auto;padding-top:16px}
+.case .res p{border-top:2px solid var(--yellow);padding-top:12px;font-size:14.5px;font-weight:700;color:var(--navy);line-height:1.7}
+@media(max-width:900px){.clist{grid-template-columns:1fr}}
+</style>
+<section class="cases" id="cases">
+  <div class="wrap">
+    <div class="hd"><span class="en">Case</span><h2>支援事例</h2></div>
+    <div class="clist">
+      <article class="case">
+        <div class="top"><span class="tag">教育系スタートアップ｜新規事業の立ち上げ</span><h3>不登校の小中学生向け<br>オンラインスクールの開校</h3></div>
+        <div class="body"><dl><dt>支援内容</dt><dd>約1年にわたり、事業計画書の作成、実施体制づくり、クラウドファンディングやSNSを使った集客戦略を伴走。</dd></dl>
+        <div class="res"><p>目標の「生徒100名での開校」を達成。全国700名超が学ぶ事業に成長し、東京商工会議所「勇気ある経営大賞」スタートアップ部門 大賞を受賞。</p></div></div>
+      </article>
+      <article class="case">
+        <div class="top"><span class="tag">音楽イベントの企画・運営｜販路開拓</span><h3>地域のコンサート事業から、<br>大手企業との協業へ</h3></div>
+        <div class="body"><dl><dt>支援内容</dt><dd>法人化に向けた事業計画の再構築、強みの言語化、ビジネスプランコンテスト用の事業計画書・プレゼン資料づくりを支援。</dd></dl>
+        <div class="res"><p>JR東日本とのコラボレーションイベントが実現し、翌年も継続。大手デベロッパーの商業施設でのコンサートにも広がる。</p></div></div>
+      </article>
+      <article class="case">
+        <div class="top"><span class="tag">建設業（鉄筋工事）｜営業体制づくり</span><h3>トップ営業から、<br>組織で売る体制へ</h3></div>
+        <div class="body"><dl><dt>支援内容</dt><dd>社長に集中していた営業・対外対応を棚卸しし、営業プロセスを整備。幹部・社員・協力会社約50名の研修とプロジェクトを推進。</dd></dl>
+        <div class="res"><p>伴走開始から約2年で、年商32億円から40億円に成長。</p></div></div>
+      </article>
     </div>
   </div>
 </section>
@@ -298,17 +342,18 @@ details.more ul{list-style:none;margin-top:12px;font-size:13px;color:var(--sub);
       </div>
       <div>
         <h3>主な取引先・登壇先</h3>
-        <div class="chips"><span>東京都</span><span>東京都中小企業振興公社</span><span>東京商工会議所</span><span>神奈川産業振興センター</span><span>横浜企業経営支援財団</span><span>相模原市産業振興財団</span><span>大田区産業振興財団</span><span>法政大学経営大学院</span><span>学習院さくらアカデミー</span><span>東京都中小企業診断士協会</span><span>東証プライム・スタンダード上場企業</span><span>各地の商工会議所・商工会</span></div>
-        <h3>立ち上げ支援</h3>
-        <div class="fig"><div><div class="n num">1,300<small>件以上</small></div><div class="l">新しい事業・商品・サービスの立ち上げ相談</div></div><div><div class="n num">1,000<small>人以上</small></div><div class="l">女性の相談・セミナー受講</div></div></div>
-        <h3>メディア掲載</h3>
-        <div class="chips"><span>産経新聞</span><span>TOKYO SMECAニュース</span><span>日本中小企業診断士協会連合会</span></div>
-        <h3>最近の主な登壇</h3>
+        <div class="chips"><span>東京都</span><span>東京都中小企業振興公社（TOKYO創業ステーション）</span><span>東京商工会議所</span><span>神奈川産業振興センター</span><span>横浜企業経営支援財団</span><span>相模原市産業振興財団</span><span>大田区産業振興財団</span><span>法政大学経営大学院</span><span>学習院さくらアカデミー</span><span>東京都中小企業診断士協会</span><span>東証プライム・スタンダード上場企業</span><span>埼玉県商工会連合会</span><span>いばらきエキスパート・バンク</span><span>各地の商工会議所・商工会</span></div>
+        <h3>支援の実績</h3>
+        <div class="fig"><div><div class="n num">50<small>社以上</small></div><div class="l">経営革新計画の策定支援</div></div><div><div class="n num">100<small>名以上</small></div><div class="l">インキュベーション施設での<br>起業家の伴走支援</div></div><div><div class="n num">1,000<small>人以上</small></div><div class="l">女性の相談・セミナー受講</div></div></div>
+        <h3>受賞・メディア掲載</h3>
+        <div class="chips"><span>中小企業診断協会「中小企業診断士の仕事」PR動画コンテスト 優秀賞（2019年）</span><span>産経新聞</span><span>TOKYO SMECAニュース</span><span>日本中小企業診断士協会連合会</span></div>
+        <h3>代表的な登壇</h3>
         <ul class="recent">
-          <li><span>2026年6月〜9月　TOKYO創業ステーション（東京都中小企業振興公社）</span>女性起業ゼミ39期（全8回）</li>
-          <li><span>2026年11月　神奈川産業振興センター</span>KIPインキュベーション施設入居者向け勉強会</li>
-          <li><span>2026年6月　TOKYO創業ステーション（東京都中小企業振興公社）</span>BtoB無形商材の売り方ワークショップ</li>
-          <li><span>2026年3月・4月　東京都中小企業振興公社</span>TOKYO起業塾 入門コース・実践コース</li>
+          <li><span>2026年11月　神奈川産業振興センター</span>販路開拓実践セミナー</li>
+          <li><span>2026年6月〜9月　東京都中小企業振興公社（TOKYO創業ステーション）</span>女性起業ゼミ 第39期（全8回）</li>
+          <li><span>2025年2月　東京都中小企業振興公社</span>営業力120%アップ研修</li>
+          <li><span>2024年10月　東京商工会議所 目黒支部</span>活きる事業計画書作成セミナー</li>
+          <li><span>2021年11月　相模原市産業振興財団</span>相手に響く自社PRセミナー</li>
         </ul>
         <details class="more"><summary>すべての登壇実績を見る</summary>
           <ul>
@@ -393,15 +438,16 @@ details.more ul{list-style:none;margin-top:12px;font-size:13px;color:var(--sub);
         <div class="sns"><a href="https://x.com/nozomi_kigyo">X</a><a href="#">Facebook</a></div>
       </div>
       <div>
-        <p>創業期や成長段階にある企業を中心に、新しい事業づくりを支援。経営者との対話を通じて考えを整理し、次に進む道を一緒に見つけることを大切にしている。</p>
-        <p>プライベートでは2児の母。仕事と子育てを両立してきた経験も、支援に活かしている。</p>
+        <p>前職では、中小企業の経営者に向けた法人営業とマーケティングに携わり、目に見えない価値をどう言葉にし、どう届ければ伝わるのかを試行錯誤してきた。2018年に中小企業診断士として独立。TOKYO創業ステーションの相談員や、商工会・商工会議所の専門家派遣などを通じて、製造・建設・小売・飲食・サービスなど幅広い業種の新しい事業づくりを支援している。</p>
+        <p>プライベートでは2児の母。</p>
         <ul class="tl">
-        <li><b>〜2018</b><span>中小企業の経営者に特化したコンサルティンググループで、法人営業・マーケティングに従事</span></li>
-        <li><b>2018.04</b><span>のぞみコンサルティング（個人事業）開業</span></li>
-        <li><b>2021.06</b><span>中小企業庁 経営革新等支援機関に認定</span></li>
-        <li><b>2022.02</b><span>のぞみコンサルティング株式会社 設立</span></li>
-        <li><b>2026.04</b><span>法政大学大学院 イノベーション・マネジメント研究科 兼任教員</span></li>
-        <li><b>2026</b><span>東京都「女性の活躍推進に向けた職場環境改善プロジェクト」専門家</span></li>
+        <li><b>2008</b><span>中小企業の経営者向けサービスを提供する会社で、法人営業（契約社数1位で社長賞）、のちにマーケティング部でDM・セミナー・Webによる集客の仕組みづくりを担当</span></li>
+        <li><b>2017</b><span>法政大学経営大学院 イノベーション・マネジメント研究科 修了（MBA）</span></li>
+        <li><b>2018</b><span>中小企業診断士として独立。横浜企業経営支援財団で、女性起業家向けシェアオフィスのインキュベーション・マネージャーを務める（〜2020）</span></li>
+        <li><b>2020</b><span>東京都中小企業振興公社 TOKYO創業ステーション 相談員（現在）</span></li>
+        <li><b>2021</b><span>中小企業庁 経営革新等支援機関に認定</span></li>
+        <li><b>2022</b><span>のぞみコンサルティング株式会社 設立</span></li>
+        <li><b>2026</b><span>法政大学大学院 兼任教員（MBA「スタートアップの創業からIPOまで」担当）／東京都「女性の活躍推進に向けた職場環境改善プロジェクト」専門家</span></li>
       </ul>
         <ul class="quals">
         <li>中小企業診断士／経営管理修士（MBA）</li>
@@ -409,7 +455,8 @@ details.more ul{list-style:none;margin-top:12px;font-size:13px;color:var(--sub);
         <li>東京都中小企業振興公社 TOKYO創業ステーション</li>
         <li>法政大学 経営大学院 兼任教員</li>
         <li>東京都中小企業診断士協会 中央支部所属</li>
-        <li>同 プレゼンスキルアップ研究会 副会長</li>
+        <li>同 プレゼンスキルアップ研究会 副会長（立ち上げメンバー）</li>
+        <li>法政スタートアップ会 運営メンバー</li>
       </ul>
       </div>
     </div>
