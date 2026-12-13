@@ -44,26 +44,25 @@ header nav .cta{background:var(--navy);color:#fff;padding:10px 18px;border-radiu
 header nav .cta:hover{background:var(--navy2);color:#fff}
 .mtoggle{display:none}
 /* hero */
-.hero{position:relative;padding:0;background:var(--navy);color:#fff;overflow:hidden;isolation:isolate}
-.hero:before{content:"";position:absolute;inset:0 0 0 28%;background:url(img/hero-team.jpg) 60% 30%/cover no-repeat;z-index:-2}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 28%,rgba(20,41,75,.9) 40%,rgba(20,41,75,.35) 62%,rgba(20,41,75,0) 88%);z-index:-1}
+.hero{position:relative;padding:0;background:#f4f8fd;color:var(--ink);overflow:hidden;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0 0 0 30%;background:url(img/hero-team.jpg) 60% 30%/cover no-repeat;z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#f4f8fd 30%,rgba(244,248,253,.92) 42%,rgba(244,248,253,.35) 62%,rgba(244,248,253,0) 85%);z-index:-1}
 .hero .in{max-width:1240px;margin:0 auto;padding:110px 24px 0;min-height:680px;display:flex;flex-direction:column}
 .hero .txt{max-width:720px;padding-bottom:64px}
 .hero h1 .nw{white-space:nowrap}
-.hero .eyebrow{font-size:14px;font-weight:700;color:var(--yellow);letter-spacing:.16em}
-.hero h1{font-family:"Noto Serif JP",serif;font-weight:700;font-size:clamp(34px,4.2vw,54px);line-height:1.38;margin:22px 0 28px;letter-spacing:.02em}
+.hero .eyebrow{font-size:14px;font-weight:700;color:var(--blue);letter-spacing:.16em;display:flex;align-items:center;gap:12px}
+.hero .eyebrow:before{content:"";width:28px;height:3px;background:var(--yellow)}
+.hero h1{font-family:"Noto Serif JP",serif;font-weight:700;font-size:clamp(34px,4.2vw,54px);line-height:1.38;margin:22px 0 28px;letter-spacing:.02em;color:var(--navy)}
 .hero h1 em{font-style:normal;color:var(--navy);background:var(--yellow);padding:0 .18em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.hero .lead{font-size:16px;line-height:2;color:rgba(255,255,255,.88)}
-.hero .lead b{color:#fff}
+.hero .lead{font-size:16px;line-height:2;color:var(--ink)}
+.hero .lead b{color:var(--navy)}
 .hero .btns{display:flex;gap:14px;margin-top:38px;flex-wrap:wrap}
-.hero .btn.sec{background:transparent;border:1px solid rgba(255,255,255,.7);color:#fff}
-.hero .btn.sec:hover{background:#fff;color:var(--navy)}
-.hstats{margin-top:auto;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.22);background:rgba(13,28,53,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.hstats{margin-top:auto;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 -1px 0 rgba(20,41,75,.06),0 10px 30px rgba(20,41,75,.08)}
 .hstats .s{padding:26px 20px 30px 24px}
-.hstats .s+.s{padding-left:24px;border-left:1px solid rgba(255,255,255,.22)}
-.hstats .n{font-family:"Cormorant Garamond",serif;font-size:44px;font-weight:600;line-height:1;color:#fff}
-.hstats .n small{font-family:"Noto Sans JP";font-size:12px;margin-left:4px;font-weight:700;color:var(--yellow)}
-.hstats .l{font-size:12px;color:rgba(255,255,255,.75);margin-top:8px;line-height:1.6}
+.hstats .s+.s{border-left:1px solid var(--line)}
+.hstats .n{font-family:"Cormorant Garamond",serif;font-size:44px;font-weight:600;line-height:1;color:var(--navy)}
+.hstats .n small{font-family:"Noto Sans JP";font-size:12px;margin-left:4px;font-weight:700;color:var(--blue)}
+.hstats .l{font-size:12px;color:var(--sub);margin-top:8px;line-height:1.6}
 /* problems */
 .problems{background:var(--bg)}
 .pcards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -130,6 +129,10 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
 .dcard li{font-size:13.5px;padding:12px 4px 12px 22px;border-bottom:1px solid var(--line);position:relative}
 .dcard li:before{content:"";position:absolute;left:4px;top:21px;width:8px;height:8px;border:2px solid var(--blue);border-radius:50%}
 .dcard .tags{display:flex;flex-wrap:wrap;gap:8px}
+.dcard .sh{font-size:12px;font-weight:700;color:var(--blue);margin:20px 0 8px;letter-spacing:.06em}
+.dcard .res{display:flex;flex-wrap:wrap;gap:12px 36px;font-size:12.5px;color:var(--sub);background:var(--sky);padding:14px 20px;margin:0 0 16px}
+.dcard .res b{display:block;font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--navy);line-height:1.1}
+.dcard .res b small{font-family:"Noto Sans JP";font-size:12px;margin-left:2px}
 .dcard .tags span{border:1px solid var(--line);background:var(--bg);padding:5px 12px;font-size:12.5px}
 .dcard .ph{background-size:cover;background-position:center}
 .dcard .links{display:flex;gap:28px;justify-content:flex-end;margin-top:28px;flex-wrap:wrap}
@@ -299,7 +302,7 @@ footer .lk{display:flex;gap:20px}
   .mtoggle span,.mtoggle:before,.mtoggle:after{content:"";position:absolute;left:9px;right:9px;height:2px;background:var(--navy)}
   .mtoggle:before{top:13px}.mtoggle span{top:19px}.mtoggle:after{top:25px}
   .hero:before{inset:0 0 auto 0;height:300px;background-position:60% 30%}
-  .hero:after{background:linear-gradient(180deg,rgba(20,41,75,.1) 0,rgba(20,41,75,.35) 150px,var(--navy) 300px)}
+  .hero:after{background:linear-gradient(180deg,rgba(244,248,253,0) 0,rgba(244,248,253,.4) 170px,#f4f8fd 290px)}
   .hero .in{padding:240px 18px 0;min-height:0}
   .hero h1{font-size:31px;margin:14px 0 18px}
   .hero .lead{font-size:14.5px}
@@ -308,11 +311,11 @@ footer .lk{display:flex;gap:20px}
   .hero .btns{flex-direction:column}
   .hero .btns .btn{justify-content:center}
   .hstats{grid-template-columns:1fr 1fr;margin-top:40px}
-  .hstats .s{padding:20px 10px 20px 0;background:none}
-  .hstats{background:none;backdrop-filter:none;-webkit-backdrop-filter:none}
-  .hstats .s+.s{padding-left:0;border-left:0}
-  .hstats .s:nth-child(even){padding-left:16px;border-left:1px solid rgba(255,255,255,.22)}
-  .hstats .s:nth-child(n+3){border-top:1px solid rgba(255,255,255,.22)}
+  .hstats .s{padding:20px 12px 20px 16px}
+  .hstats{margin-left:-18px;margin-right:-18px}
+  .hstats .s+.s{border-left:0}
+  .hstats .s:nth-child(even){border-left:1px solid var(--line)}
+  .hstats .s:nth-child(n+3){border-top:1px solid var(--line)}
   .hstats .n{font-size:34px}
   .pcards{grid-template-columns:1fr}
   .pclose strong{font-size:19px}
@@ -416,15 +419,15 @@ footer .lk{display:flex;gap:20px}
       <h2>アイデアを、<br>3つのサービスで<br>事業にする。</h2>
     </div>
     <div>
-      <p style="color:var(--sub);margin-bottom:26px">中小企業・スタートアップの経営者や新規事業のご担当者、セミナーを企画する自治体・支援機関の方へ。会社の状況や段階に合わせて、必要な関わり方をご提案します。</p>
+      <p style="color:var(--sub);margin-bottom:26px">中小企業・スタートアップの経営者の方、セミナーや専門家派遣を企画する自治体・支援機関のご担当者の方へ。新しい商品・サービスを事業にするまでを、3つのサービスでお手伝いします。</p>
       <div class="slist">
-        <a class="sitem" href="#d1"><span class="no">01</span><div><h3>新規事業・新商品の立ち上げ支援</h3><p>アイデアの整理から事業計画づくり、実行体制の構築まで。新しい事業を形にするプロセスに伴走します。</p></div><span class="ar">→</span></a>
-        <a class="sitem" href="#d2"><span class="no">02</span><div><h3>営業・販促支援</h3><p>商品・サービスの強みを整理し、お客さまに「伝わる・売れる」しくみをつくります。販路開拓やブランディングも。</p></div><span class="ar">→</span></a>
-        <a class="sitem" href="#seminar"><span class="no">03</span><div><h3>セミナー・研修</h3><p>参加者同士が意見を出し合い、新しい商品や売り方のアイデアを一緒に考える、共創型の場をつくります。</p></div><span class="ar">→</span></a>
+        <a class="sitem" href="#d1"><span class="no">01</span><div><h3>新規事業・新商品の立ち上げ支援</h3><p>アイデアの整理から、商品・サービスのコンセプトづくり、事業計画書・プレゼン資料の作成、実行まで伴走します。</p></div><span class="ar">→</span></a>
+        <a class="sitem" href="#d2"><span class="no">02</span><div><h3>営業・販促支援</h3><p>商品・サービスの強みを整理し、販路開拓の戦略づくりから、営業資料・ホームページなど販促物の改善まで支援します。</p></div><span class="ar">→</span></a>
+        <a class="sitem" href="#seminar"><span class="no">03</span><div><h3>セミナー・研修</h3><p>創業、事業計画、営業・販路開拓、プレゼンなどをテーマに、自治体・支援機関・大学・企業で登壇。登壇実績は100回以上です。</p></div><span class="ar">→</span></a>
       </div>
       <div class="jk">
         <img src="img/meeting.jpg" alt="意見を出し合う女性社員たち">
-        <div><span class="k">中小企業の女性活躍コンサルティング</span><h3>女性の視点を、会社の力に。</h3><p>女性の視点を活かした新しい商品・サービスづくりと、誰かが休んでも回る組織づくりを支援します。</p></div>
+        <div><span class="k">中小企業の女性活躍コンサルティング</span><h3>女性の視点を、会社の力に。</h3><p>女性の視点を活かした、新しい商品・サービスづくりを支援します。</p></div>
         <a class="btn" href="https://xn--vusw9m87l4o6a.jp/">専用サイトへ</a>
       </div>
     </div>
@@ -460,14 +463,15 @@ footer .lk{display:flex;gap:20px}
     <div class="dcard" id="d1">
       <div class="body">
         <div class="top"><span class="no">01</span><div><span class="tg"><b>MAIN SERVICE</b>New Business</span><h3>新規事業・新商品の立ち上げ支援</h3></div></div>
-        <p class="desc">創業や新規事業の立ち上げに向けて、事業計画づくりから実行までをサポートします。</p>
+        <p class="desc">創業や新規事業・新商品の立ち上げに向けて、アイデアの整理から事業計画づくり、実行までをサポートします。</p>
+        <div class="res"><div><b>1,300<small>件以上</small></b>新しい事業・商品・サービスの立ち上げ相談</div></div>
         <ul>
           <li>アイデアの整理・ターゲットの明確化</li>
-          <li>事業計画・経営計画の策定</li>
           <li>商品・サービスのコンセプトづくり</li>
+          <li>事業計画・経営計画の策定</li>
+          <li>第三者に伝わる事業計画書・プレゼン資料の作成</li>
+          <li>融資・ビジネスプランコンテストに向けた準備</li>
           <li>実行体制・スケジュールの構築</li>
-          <li>事業計画のプレゼン資料づくり</li>
-          <li>実現を後押しする資金調達（補助金・融資）のご相談</li>
         </ul>
         <div class="links"><a href="#contact">立ち上げ支援のご相談</a></div>
       </div>
@@ -494,8 +498,12 @@ footer .lk{display:flex;gap:20px}
     <div class="dcard" id="seminar">
       <div class="body">
         <div class="top"><span class="no">03</span><div><span class="tg">Seminar &amp; Training</span><h3>セミナー・研修</h3></div></div>
-        <p class="desc">大切にしているのは、イノベーションと共創（コ・クリエーション）。「聞いて終わり」ではなく、参加者同士が意見を出し合い、一緒に考える参加型のセミナー・研修です。たとえば、カスタマージャーニーマップを使って、新しい販促や売り方のアイデアを考えます。自治体・支援機関・大学・企業などでの登壇実績は100回以上です。</p>
-        <div class="tags"><span>新商品のアイデアづくり</span><span>売り方のアイデア（カスタマージャーニーマップ）</span><span>創業・起業</span><span>事業計画づくり</span><span>販路開拓・営業</span><span>プレゼン・伝え方</span><span>女性活躍</span></div>
+        <p class="desc">創業・起業、事業計画づくり、営業・販路開拓、プレゼンなどをテーマに、中小企業の経営者や起業を目指す方に向けたセミナー・研修を行っています。受講者がご自身の事業に置き換えて考えられる、実践的な内容が得意です。</p>
+        <div class="res"><div><b>100<small>回以上</small></b>セミナー・研修の登壇（2018年〜）</div><div><b>50<small>団体以上</small></b>自治体・支援機関・大学・企業</div></div>
+        <p class="sh">主なテーマ</p>
+        <div class="tags"><span>創業・起業</span><span>事業計画づくり</span><span>新商品・新サービスの企画</span><span>販路開拓・営業</span><span>プレゼン・伝え方</span><span>経営の数字</span><span>女性活躍</span></div>
+        <p class="sh">主な登壇先</p>
+        <div class="tags"><span>東京都中小企業振興公社（TOKYO創業ステーション）</span><span>東京商工会議所</span><span>各地の商工会議所・商工会</span><span>神奈川産業振興センター</span><span>法政大学経営大学院</span><span>東証プライム・スタンダード上場企業</span></div>
         <div class="links"><a href="https://xn--vusw9m87l4o6a.jp/#nzjk-seminar">女性活躍セミナー・研修メニュー</a><a href="#contact">講師のご依頼はこちら</a></div>
       </div>
       <div class="ph" style="background-image:url(img/seminar-speaker.jpg)"></div>
