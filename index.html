@@ -3,371 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>のぞみコンサルティング株式会社｜新しい商品・サービスを“売れる事業”に。新規事業・営業販促を支援する中小企業診断士</title>
-<meta name="description" content="中小企業診断士・MBAの代表が、新しい商品・サービスの事業計画づくりから営業・販促まで伴走します。年間200件以上の起業・経営相談、セミナー・研修登壇100回以上。参加型のセミナー・ワークショップ、中小企業の女性活躍コンサルティングも行っています。">
+<title>のぞみコンサルティング株式会社｜新しい商品・サービスを“売れる事業”に。新規事業・営業販促・セミナー研修</title>
+<meta name="description" content="のぞみコンサルティング株式会社は、中小企業の新規事業・新商品の立ち上げ、営業・販促、セミナー・研修を支援する経営コンサルティング会社です。年間200件以上の起業・経営相談、セミナー・研修の登壇100回以上。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Barlow:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#14294b;--navy2:#24406e;--blue:#3a6fb0;--sky:#eef4fb;--sky2:#dde9f7;--yellow:#f2b632;--ylt:#fff6dc;--ink:#2b2f36;--sub:#5d6470;--line:#dfe5ee;--bg:#f7f9fc}
+:root{--navy:#13284a;--navy2:#1f3c6b;--blue:#2c62a8;--yellow:#f2b632;--ylt:#fff4d6;--ink:#222832;--sub:#5a6270;--line:#e1e6ee;--bg:#f4f6f9;--sky:#eaf1f9}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:"Noto Sans JP",sans-serif;color:var(--ink);line-height:1.9;font-size:15px;letter-spacing:.04em;background:#fff;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:"Zen Kaku Gothic New",sans-serif;color:var(--ink);line-height:1.85;font-size:15.5px;letter-spacing:.03em;background:#fff;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.serif{font-family:"Noto Serif JP",serif}
-.en{font-family:"Cormorant Garamond",serif;font-weight:600;letter-spacing:.02em}
-section{padding:96px 0}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.num{font-family:Barlow,sans-serif;font-weight:600;letter-spacing:0}
+section{padding:100px 0}
 .sp{display:none}
-/* heading */
-.hd{margin-bottom:56px}
+.hd{margin-bottom:48px}
 .hd.c{text-align:center}
-.hd .en{display:block;font-size:56px;line-height:1;color:var(--navy)}
-.hd .ja{display:block;font-size:13px;font-weight:700;color:var(--navy);margin-top:8px;letter-spacing:.12em}
-.hd h2{font-family:"Noto Serif JP",serif;font-weight:600;font-size:26px;color:var(--navy);margin-top:28px;line-height:1.6}
-.hd p{color:var(--sub);margin-top:16px}
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:14px;padding:16px 28px;font-weight:700;font-size:14px;border-radius:2px;transition:.2s}
-.btn:after{content:"→";font-size:16px}
+.hd .en{display:block;font-family:Barlow,sans-serif;font-weight:600;font-size:14px;color:var(--blue);letter-spacing:.06em}
+.hd h2{font-size:32px;font-weight:900;color:var(--navy);line-height:1.45;margin-top:6px;letter-spacing:.04em}
+.hd p{color:var(--sub);margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:17px 30px;font-weight:700;font-size:15px;transition:.2s}
+.btn:after{content:"→"}
 .btn.pri{background:var(--yellow);color:var(--navy)}
-.btn.pri:hover{background:#e6a51c}
-.btn.sec{border:1px solid var(--navy);color:var(--navy);background:#fff}
-.btn.sec:hover{background:var(--navy);color:#fff}
-.btn.wh{border:1px solid #fff;color:#fff}
-/* header */
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-header .in{display:flex;align-items:center;justify-content:space-between;height:72px;max-width:1240px;margin:0 auto;padding:0 24px}
-header .logo img{height:26px;width:auto}
-header nav{display:flex;align-items:center;gap:26px;font-size:13px;font-weight:500}
-header nav a:hover{color:var(--blue)}
-header nav .cta{background:var(--navy);color:#fff;padding:10px 18px;border-radius:2px}
-header nav .cta:hover{background:var(--navy2);color:#fff}
-.mtoggle{display:none}
-/* hero */
-.hero{position:relative;padding:0;background:#f4f8fd;color:var(--ink);overflow:hidden;isolation:isolate}
-.hero:before{content:"";position:absolute;inset:0 0 0 30%;background:url(img/hero-team.jpg) 60% 30%/cover no-repeat;z-index:-2}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#f4f8fd 30%,rgba(244,248,253,.92) 42%,rgba(244,248,253,.35) 62%,rgba(244,248,253,0) 85%);z-index:-1}
-.hero .in{max-width:1240px;margin:0 auto;padding:110px 24px 0;min-height:680px;display:flex;flex-direction:column}
-.hero .txt{max-width:720px;padding-bottom:64px}
-.hero h1 .nw{white-space:nowrap}
-.hero .eyebrow{font-size:14px;font-weight:700;color:var(--blue);letter-spacing:.16em;display:flex;align-items:center;gap:12px}
-.hero .eyebrow:before{content:"";width:28px;height:3px;background:var(--yellow)}
-.hero h1{font-family:"Noto Serif JP",serif;font-weight:700;font-size:clamp(34px,4.2vw,54px);line-height:1.38;margin:22px 0 28px;letter-spacing:.02em;color:var(--navy)}
-.hero h1 em{font-style:normal;color:var(--navy);background:var(--yellow);padding:0 .18em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.hero .lead{font-size:16px;line-height:2;color:var(--ink)}
-.hero .lead b{color:var(--navy)}
-.hero .btns{display:flex;gap:14px;margin-top:38px;flex-wrap:wrap}
-.hstats{margin-top:auto;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 -1px 0 rgba(20,41,75,.06),0 10px 30px rgba(20,41,75,.08)}
-.hstats .s{padding:26px 20px 30px 24px}
-.hstats .s+.s{border-left:1px solid var(--line)}
-.hstats .n{font-family:"Cormorant Garamond",serif;font-size:44px;font-weight:600;line-height:1;color:var(--navy)}
-.hstats .n small{font-family:"Noto Sans JP";font-size:12px;margin-left:4px;font-weight:700;color:var(--blue)}
-.hstats .l{font-size:12px;color:var(--sub);margin-top:8px;line-height:1.6}
-/* problems */
-.problems{background:var(--bg)}
-.pcards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.pcard{background:#fff;padding:36px 30px;border-top:3px solid var(--navy);box-shadow:0 6px 20px rgba(20,41,75,.05)}
-.pcard .q{display:flex;gap:10px;font-family:"Noto Serif JP",serif;font-weight:600;font-size:18px;color:var(--navy);line-height:1.6}
-.pcard .q:before{content:"✓";flex:none;width:22px;height:22px;background:var(--yellow);color:var(--navy);font-size:13px;display:grid;place-items:center;margin-top:5px;font-family:sans-serif;font-weight:700}
-.pcard p{margin-top:16px;font-size:14px;color:var(--sub)}
-.pcard .pto{display:block;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;font-weight:700;color:var(--blue)}
-.pcard .pto:hover{color:var(--navy)}
-.pclose{text-align:center;margin-top:56px;font-family:"Noto Serif JP",serif;color:var(--navy)}
-.pclose span{display:block;font-size:16px}
-.pclose strong{display:block;font-size:24px;font-weight:600;margin-top:6px}
-.pclose strong mark{background:linear-gradient(transparent 70%,var(--ylt) 70%);color:inherit}
-/* services */
-.svc .grid{display:grid;grid-template-columns:300px 1fr;gap:60px}
-.svc .side h2{font-family:"Noto Serif JP",serif;font-size:24px;color:var(--navy);line-height:1.7;font-weight:600;margin-top:28px}
-.slist{display:flex;flex-direction:column;gap:16px}
-.sitem{display:grid;grid-template-columns:60px 1fr 44px;gap:18px;align-items:center;border:1px solid var(--line);padding:28px 28px;background:#fff;transition:.2s}
-.sitem:hover{border-color:var(--navy);box-shadow:0 8px 24px rgba(20,41,75,.08)}
-.sitem .no{font-family:"Cormorant Garamond",serif;font-size:34px;color:var(--blue);font-weight:600}
-.sitem h3{font-family:"Noto Serif JP",serif;font-size:19px;color:var(--navy);font-weight:600}
-.sitem .wq{display:block;font-size:12.5px;color:var(--sub);margin-bottom:4px}
-.sitem .wq:before{content:"「"}.sitem .wq:after{content:"」"}
-.h3s{display:block;font-family:"Noto Sans JP",sans-serif;font-size:12px;font-weight:700;color:var(--blue);letter-spacing:.08em;margin-top:4px}
-.dcard h3 .sitem .wq{display:block;font-size:12.5px;color:var(--sub);margin-bottom:4px}
-.sitem .wq:before{content:"「"}.sitem .wq:after{content:"」"}
-.h3s{font-size:13px;margin-top:8px}
-.sitem p{font-size:13.5px;color:var(--sub);margin-top:6px;line-height:1.8}
-.sitem .ar{width:40px;height:40px;background:var(--navy);color:#fff;display:grid;place-items:center}
-.jk{margin-top:28px;display:grid;grid-template-columns:180px 1fr auto;gap:28px;align-items:center;background:linear-gradient(100deg,#fbf3f7,#f3effa);padding:26px 30px;border:1px solid #eadff0}
-.jk img{aspect-ratio:16/10;object-fit:cover;width:100%}
-.jk .k{font-size:12px;font-weight:700;color:#c4567f;letter-spacing:.1em}
-.jk h3{font-family:"Noto Serif JP",serif;color:#4a2c5a;font-size:19px;font-weight:600;margin:4px 0 6px}
-.jk p{font-size:13.5px;color:var(--sub);line-height:1.8}
-.jk .btn{background:#4a2c5a;color:#fff;white-space:nowrap}
-/* concept */
-.concept{background:linear-gradient(160deg,var(--sky2),var(--sky));position:relative;overflow:hidden}
-.concept .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
-.concept .lead{font-family:"Noto Serif JP",serif;font-size:22px;color:var(--navy);font-weight:600;margin-top:24px}
-.concept .sub{color:var(--sub);margin-top:8px;font-size:14px}
-.clist{margin-top:36px;display:flex;flex-direction:column;gap:12px}
-.ci{background:#fff;padding:24px 26px;display:grid;grid-template-columns:44px 1fr;gap:16px}
-.ci .no{width:40px;height:40px;background:var(--navy);color:var(--yellow);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:20px;font-weight:600}
-.ci h3{font-family:"Noto Serif JP",serif;font-size:18px;color:var(--navy);font-weight:600}
-.ci p{font-size:13.5px;color:var(--sub);margin-top:4px}
-.concept .big{text-align:center}
-.concept .big .mark{width:96px;height:96px;margin:0 auto 26px}
-.concept .big p{font-family:"Noto Serif JP",serif;font-size:32px;line-height:1.6;color:var(--navy);font-weight:600}
-.concept .big span{display:block;margin-top:22px;color:var(--sub);font-size:13.5px;line-height:2}
-.concept .wm{position:absolute;left:0;right:0;bottom:-22px;text-align:center;font-family:"Cormorant Garamond",serif;font-size:120px;color:rgba(255,255,255,.55);line-height:1;white-space:nowrap;pointer-events:none}
-/* details */
-.details{background:var(--navy);color:#fff}
-.details .hd .en,.details .hd .ja{color:#fff}
-.details .hd p{color:rgba(255,255,255,.8)}
-.dcard{display:grid;grid-template-columns:1fr 380px;background:#fff;color:var(--ink);margin-bottom:28px}
-.dcard .body{padding:44px 44px 40px}
-.dcard .top{display:flex;align-items:center;gap:18px;border-bottom:1px solid var(--line);padding-bottom:18px}
-.dcard .no{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--blue);line-height:1.2;font-weight:600}
-.dcard .tg{font-size:11px;font-family:"Cormorant Garamond",serif;letter-spacing:.1em;color:var(--sub);font-size:14px}
-.dcard .tg b{background:var(--yellow);color:var(--navy);font-family:"Noto Sans JP";font-size:10px;padding:2px 8px;margin-right:8px;letter-spacing:.1em}
-.dcard h3{font-family:"Noto Serif JP",serif;font-size:26px;color:var(--navy);font-weight:600;line-height:1.4}
-.dcard .desc{margin:20px 0 16px;font-weight:500;color:var(--navy)}
-.dcard ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
-.dcard li{font-size:13.5px;padding:12px 4px 12px 22px;border-bottom:1px solid var(--line);position:relative}
-.dcard li:before{content:"";position:absolute;left:4px;top:21px;width:8px;height:8px;border:2px solid var(--blue);border-radius:50%}
-.dcard .tags{display:flex;flex-wrap:wrap;gap:8px}
-.dcard .sh{font-size:12px;font-weight:700;color:var(--blue);margin:20px 0 8px;letter-spacing:.06em}
-.dcard .res{display:flex;flex-wrap:wrap;gap:12px 36px;font-size:12.5px;color:var(--sub);background:var(--sky);padding:14px 20px;margin:0 0 16px}
-.dcard .res b{display:block;font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--navy);line-height:1.1}
-.dcard .res b small{font-family:"Noto Sans JP";font-size:12px;margin-left:2px}
-.dcard .tags span{border:1px solid var(--line);background:var(--bg);padding:5px 12px;font-size:12.5px}
-.dcard .ph{background-size:cover;background-position:center}
-.dcard .links{display:flex;gap:28px;justify-content:flex-end;margin-top:28px;flex-wrap:wrap}
-.dcard .links a{font-size:13.5px;font-weight:700;color:var(--navy);border-bottom:1px solid var(--navy);padding-bottom:6px;display:flex;gap:22px}
-.dcard .links a:after{content:"→";background:var(--navy);color:#fff;padding:0 10px;font-size:12px}
-/* achievements */
-.ach .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-.ach .photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.ach .photos figure:first-child{grid-column:1/3}
-.ach figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
-.ach figcaption{font-size:11.5px;color:var(--sub);margin-top:6px}
-.ach h3{font-size:14px;font-weight:700;color:var(--navy);margin:0 0 12px;display:flex;align-items:center;gap:10px}
-.ach h3:before{content:"";width:18px;height:2px;background:var(--yellow)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
-.chips span{background:var(--bg);border:1px solid var(--line);padding:8px 14px;font-size:13px;font-family:"Noto Serif JP",serif;color:var(--navy)}
-.fund{background:var(--sky);padding:20px 24px;display:flex;gap:28px;align-items:center;margin-bottom:30px}
-.fund .n{font-family:"Cormorant Garamond",serif;font-size:34px;color:var(--navy);font-weight:600;line-height:1}
-.fund .n small{font-family:"Noto Sans JP";font-size:12px;margin-left:2px}
-.fund .l{font-size:12px;color:var(--sub)}
-.recent{list-style:none;border-top:1px solid var(--line)}
-.recent li{padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}
-.recent li span{display:block;font-size:12px;color:var(--sub)}
-details.more{margin-top:18px}
-details.more summary{cursor:pointer;font-size:13px;font-weight:700;color:var(--blue);list-style:none}
-details.more summary:after{content:" ＋"}
-details.more[open] summary:after{content:" －"}
-details.more ul{list-style:none;margin-top:12px;font-size:12.5px;color:var(--sub);line-height:1.9;max-height:360px;overflow:auto;padding-right:8px}
-/* draft placeholder */
-.draft{border:2px dashed #e0a52a;background:#fffaf0;padding:28px;text-align:center;color:#8a6417;font-size:14px;line-height:1.9}
-.draft b{display:block;font-size:15px;margin-bottom:4px}
-/* voice */
-.voice{background:var(--bg)}
-/* message */
-.msg .grid{display:block;max-width:760px}
-.msg img{aspect-ratio:4/3;object-fit:cover;width:100%}
-.msg h2{font-family:"Noto Serif JP",serif;font-size:30px;color:var(--navy);font-weight:600;line-height:1.6;margin:22px 0 26px}
-.msg p{margin-bottom:14px;font-size:15px}
-.msg .sign{margin-top:24px;text-align:right;font-size:13px;color:var(--sub)}
-.msg .sign b{font-family:"Noto Serif JP",serif;font-size:20px;color:var(--navy);margin-left:12px}
-/* philosophy */
-.philo .k{font-size:12px;font-weight:700;color:var(--blue);letter-spacing:.14em;margin-bottom:8px}
-.philo .k.c{text-align:center}
-.pl-top{display:grid;grid-template-columns:120px 1fr;gap:40px;align-items:center;max-width:880px;margin:0 auto 48px}
-.pl-top img{width:120px;height:120px}
-.pl-main{font-family:"Noto Serif JP",serif;font-size:30px;color:var(--navy);font-weight:600;line-height:1.6}
-.pl-sub{color:var(--sub);font-size:14px;margin-top:14px}
-.pl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.pl-box{background:var(--sky);padding:28px 26px;font-size:14px}
-.pl-box .vs{font-family:"Noto Serif JP",serif;font-size:18px;color:var(--navy);font-weight:600;margin-bottom:6px}
-.pl-box .en2{font-family:"Cormorant Garamond",serif;font-size:24px;letter-spacing:.04em}
-.pl-act{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--navy);margin-top:14px}
-.pl-act li{padding:26px 20px;border-bottom:1px solid var(--line)}
-.pl-act li+li{border-left:1px solid var(--line)}
-.pl-act span{display:block;font-family:"Cormorant Garamond",serif;font-size:26px;color:var(--yellow);font-weight:600;line-height:1}
-.pl-act b{display:block;font-family:"Noto Serif JP",serif;font-size:17px;color:var(--navy);margin:10px 0 6px}
-.pl-act p{font-size:13px;color:var(--sub)}
-.philo{padding-bottom:90px}
-.pl-top{margin-bottom:28px}
-details.pmore{max-width:880px;margin:0 auto}
-details.pmore summary{cursor:pointer;list-style:none;text-align:center;font-size:14px;font-weight:700;color:var(--navy);border:1px solid var(--navy);padding:14px;max-width:420px;margin:0 auto}
-details.pmore summary::-webkit-details-marker{display:none}
-details.pmore summary:after{content:"　＋"}
-details.pmore[open] summary:after{content:"　－"}
-details.pmore[open] summary{margin-bottom:36px}
-/* profile */
-.profile{background:var(--sky)}
-.profile .grid{display:grid;grid-template-columns:320px 1fr;gap:60px}
-.profile .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
-.profile .role{font-size:13px;color:var(--sub);margin-top:18px}
-.profile .nm{font-family:"Noto Serif JP",serif;font-size:30px;color:var(--navy);font-weight:600;letter-spacing:.12em}
-.profile .nm small{font-size:13px;letter-spacing:.06em;color:var(--sub);margin-left:10px;font-family:"Noto Sans JP"}
-.profile .tagline{display:inline-block;font-family:"Noto Serif JP",serif;font-size:14px;color:var(--navy);border-bottom:2px solid var(--yellow);padding-bottom:4px;margin-bottom:14px}
-.profile .catch{font-family:"Noto Serif JP",serif;font-size:21px;color:var(--navy);font-weight:600;margin-bottom:18px}
-.profile p{font-size:14.5px;margin-bottom:12px}
-.tl{list-style:none;margin:30px 0;border-left:2px solid var(--sky2);padding-left:0}
-.tl li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:9px 0 9px 22px;position:relative;font-size:14px}
-.tl li:before{content:"";position:absolute;left:-6px;top:17px;width:10px;height:10px;background:var(--yellow);border-radius:50%}
-.tl li b{color:var(--navy);font-family:"Cormorant Garamond",serif;font-size:17px;line-height:1.5}
-.quals{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;list-style:none;background:#fff;padding:22px 26px;font-size:13px}
-.quals li{padding-left:14px;position:relative}
-.quals li:before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;background:var(--navy)}
-.sns{display:flex;gap:16px;margin-top:18px;font-size:13px;font-weight:700;color:var(--navy)}
-.sns a{border-bottom:1px solid var(--navy)}
-/* flow */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
-.step{padding:0 22px 0 0;position:relative}
-.step .dot{display:flex;align-items:center;gap:0;margin-bottom:20px}
-.step .dot i{width:16px;height:16px;border-radius:50%;background:var(--navy);flex:none}
-.step .dot:after{content:"";flex:1;height:1px;background:var(--line)}
-.step:last-child .dot:after{display:none}
-.step .en{color:var(--blue);font-size:15px;letter-spacing:.12em}
-.step h3{font-family:"Noto Serif JP",serif;font-size:19px;color:var(--navy);font-weight:600;margin:4px 0 10px}
-.step p{font-size:13.5px;color:var(--sub)}
-.flowcta{text-align:center;margin-top:56px}
-/* news */
-.news{background:var(--bg)}
-.nlist{list-style:none;border-top:1px solid var(--line);background:#fff}
-.nlist li{display:grid;grid-template-columns:130px 110px 1fr;gap:16px;padding:20px 24px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
-.nlist time{font-family:"Cormorant Garamond",serif;font-size:16px;color:var(--sub)}
-.nlist .cat{font-size:11px;font-weight:700;color:var(--navy);border:1px solid var(--navy);text-align:center;padding:1px 6px}
-.nlist a:hover{color:var(--blue)}
-.ncols{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.ncol{background:#fff}
-.ncol .nh{background:var(--navy);color:#fff;text-align:center;font-weight:700;font-size:14px;padding:12px;letter-spacing:.1em}
-.ncol:nth-child(2) .nh{background:var(--blue)}
-.ncol:nth-child(3) .nh{background:var(--yellow);color:var(--navy)}
-.ncol ul{list-style:none;padding:6px 18px 12px}
-.ncol li{padding:12px 0;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.7}
-.ncol li:last-child{border-bottom:0}
-.ncol time{display:block;font-family:"Cormorant Garamond",serif;font-size:15px;color:var(--sub)}
-.ncol a:hover{color:var(--blue)}
-/* company */
-.company .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
-.phil img{width:56px;height:56px;margin-bottom:14px}
-.phil details{margin-top:22px;border-top:1px solid var(--sky2);padding-top:14px}
-.phil summary{cursor:pointer;list-style:none;font-size:13px;font-weight:700;color:var(--blue)}
-.phil summary::-webkit-details-marker{display:none}
-.phil summary:after{content:" ＋"}.phil details[open] summary:after{content:" －"}
-.phil ol{list-style:none;margin-top:10px}
-.phil ol li{font-size:13px;padding:8px 0;border-bottom:1px solid var(--sky2)}
-.phil ol b{display:block;color:var(--navy);font-size:14px}
-.ctable{width:100%;border-collapse:collapse;font-size:14px}
-.ctable th,.ctable td{border-bottom:1px solid var(--line);padding:16px 8px;text-align:left;vertical-align:top}
-.ctable th{width:110px;color:var(--navy);font-weight:700}
-.phil{background:var(--sky);padding:34px}
-.phil .en{font-size:30px;color:var(--navy);display:block;line-height:1.2}
-.phil .k{font-size:12px;font-weight:700;color:var(--blue);letter-spacing:.12em;margin-top:22px}
-.phil p{font-size:14px}
-.phil .vs{font-family:"Noto Serif JP",serif;font-size:18px;color:var(--navy);font-weight:600}
-/* contact */
-.contact{background:var(--navy);color:#fff}
-.contact .hd .en,.contact .hd .ja{color:#fff}
-.contact .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
-.contact .two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:48px}
-.contact .dl{border:1px solid rgba(255,255,255,.3);padding:30px;text-align:center}
-.contact .dl p{font-size:14px;margin-bottom:18px;opacity:.9}
-.contact .info p{font-size:14px;opacity:.9;margin-bottom:14px}
-.contact .types{display:flex;flex-direction:column;gap:10px;margin-top:24px}
-.contact .types span{border:1px solid rgba(255,255,255,.3);padding:12px 16px;font-size:14px}
-.form{background:#fff;color:var(--ink);padding:36px}
-.form label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px;color:var(--navy)}
-.form label i{font-style:normal;background:var(--yellow);font-size:10px;padding:1px 6px;margin-left:6px;color:var(--navy)}
-.form input,.form textarea,.form select{width:100%;border:1px solid var(--line);background:var(--bg);padding:12px;font:inherit;font-size:14px}
-.form textarea{height:130px}
-.form .note{font-size:12px;color:var(--sub);margin-top:14px}
-.form button{margin-top:20px;width:100%;justify-content:center;border:0;cursor:pointer;font-family:inherit}
-footer{background:#0d1c35;color:rgba(255,255,255,.8);padding:44px 0;font-size:12.5px}
-footer .in{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
-footer b{color:#fff;font-size:15px;font-family:"Noto Serif JP",serif}
-footer .lk{display:flex;gap:20px}
-/* responsive */
-@media(max-width:900px){
-  body{font-size:14.5px}
-  .sp{display:inline}.pc{display:none}
-  section{padding:76px 0}
-  .wrap{padding:0 18px}
-  .hd{margin-bottom:38px}
-  .hd .en{font-size:42px}
-  .hd h2{font-size:21px}
-  header .in{height:60px;padding:0 16px}
-  header .logo img{height:20px}
-  header nav{display:none}
-  header nav.open{display:flex;position:absolute;top:60px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line)}
-  header nav.open a{padding:14px 20px;border-top:1px solid var(--line)}
-  header nav.open .cta{margin:12px 20px;text-align:center}
-  .mtoggle{display:block;background:none;border:0;width:40px;height:40px;position:relative;cursor:pointer}
-  .mtoggle span,.mtoggle:before,.mtoggle:after{content:"";position:absolute;left:9px;right:9px;height:2px;background:var(--navy)}
-  .mtoggle:before{top:13px}.mtoggle span{top:19px}.mtoggle:after{top:25px}
-  .hero:before{inset:0 0 auto 0;height:300px;background-position:60% 30%}
-  .hero:after{background:linear-gradient(180deg,rgba(244,248,253,0) 0,rgba(244,248,253,.4) 170px,#f4f8fd 290px)}
-  .hero .in{padding:240px 18px 0;min-height:0}
-  .hero h1{font-size:31px;margin:14px 0 18px}
-  .hero .lead{font-size:14.5px}
-  .hero h1 .nw{white-space:normal}
-  .hero .txt{padding-bottom:0}
-  .hero .btns{flex-direction:column}
-  .hero .btns .btn{justify-content:center}
-  .hstats{grid-template-columns:1fr 1fr;margin-top:40px}
-  .hstats .s{padding:20px 12px 20px 16px}
-  .hstats{margin-left:-18px;margin-right:-18px}
-  .hstats .s+.s{border-left:0}
-  .hstats .s:nth-child(even){border-left:1px solid var(--line)}
-  .hstats .s:nth-child(n+3){border-top:1px solid var(--line)}
-  .hstats .n{font-size:34px}
-  .pcards{grid-template-columns:1fr}
-  .pclose strong{font-size:19px}
-  .svc .grid{grid-template-columns:1fr;gap:10px}
-  .sitem{grid-template-columns:40px 1fr;padding:22px 18px}
-  .sitem .ar{display:none}
-  .jk{grid-template-columns:1fr;gap:14px;padding:20px}
-  .concept .grid{grid-template-columns:1fr;gap:40px}
-  .concept .big p{font-size:28px}
-  .concept .wm{font-size:44px;bottom:-8px}
-  .dcard{grid-template-columns:1fr}
-  .dcard .ph{height:200px;order:-1}
-  .dcard .body{padding:28px 20px}
-  .dcard h3{font-size:21px}
-  .dcard ul{grid-template-columns:1fr}
-  .dcard .links{justify-content:flex-start}
-  .ach .grid,.msg .grid,.profile .grid,.company .grid,.contact .grid{grid-template-columns:1fr;gap:36px}
-  .fund{flex-wrap:wrap;gap:16px}
-  .msg h2{font-size:23px}
-  .profile .pic{max-width:260px}
-  .quals{grid-template-columns:1fr}
-  .pl-top{grid-template-columns:1fr;gap:18px;text-align:center}
-  .pl-top img{width:84px;height:84px;margin:0 auto}
-  .pl-main{font-size:22px}
-  .pl-grid{grid-template-columns:1fr}
-  .pl-act{grid-template-columns:1fr}
-  .pl-act li+li{border-left:0}
-  .tl li{grid-template-columns:80px 1fr}
-  .steps{grid-template-columns:1fr;gap:26px}
-  .step{padding:0 0 0 30px;border-left:1px solid var(--line);margin-left:7px}
-  .step .dot{position:absolute;left:-8px;top:4px;margin:0}
-  .step .dot:after{display:none}
-  .ncols{grid-template-columns:1fr}
-  .contact .two{grid-template-columns:1fr}
-  .nlist li{grid-template-columns:1fr auto;padding:16px 18px;gap:4px 12px}
-  .nlist li a{grid-column:1/3}
-  .form{padding:24px 18px}
-}
+.btn.pri:hover{background:#e3a41f}
+.btn.nv{background:var(--navy);color:#fff}
+.btn.nv:hover{background:var(--navy2)}
+.btn.ol{border:2px solid var(--navy);color:var(--navy);padding:15px 28px}
+.btn.ol:hover{background:var(--navy);color:#fff}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:900px){body{font-size:15px}.sp{display:inline}.pc{display:none}section{padding:72px 0}.wrap{padding:0 18px}.hd{margin-bottom:34px}.hd h2{font-size:25px}}
 </style>
 </head>
 <body>
 
+<style>
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;justify-content:space-between;height:72px;max-width:1240px;margin:0 auto;padding:0 24px}
+header .logo img{height:26px;width:auto}
+header nav{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:500}
+header nav a:hover{color:var(--blue)}
+header nav .cta{background:var(--navy);color:#fff;padding:11px 20px;font-weight:700}
+header nav .cta:hover{background:var(--navy2);color:#fff}
+.mtoggle{display:none}
+@media(max-width:900px){
+  header .in{height:60px;padding:0 16px}header .logo img{height:20px}
+  header nav{display:none}
+  header nav.open{display:flex;position:absolute;top:60px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line)}
+  header nav.open a{padding:14px 20px;border-top:1px solid var(--line)}
+  header nav.open .cta{margin:12px 20px;text-align:center}
+  .mtoggle{display:block;background:none;border:0;width:44px;height:44px;position:relative;cursor:pointer}
+  .mtoggle span,.mtoggle:before,.mtoggle:after{content:"";position:absolute;left:11px;right:11px;height:2px;background:var(--navy)}
+  .mtoggle:before{top:15px}.mtoggle span{top:21px}.mtoggle:after{top:27px}
+}
+</style>
 <header>
   <div class="in">
     <a class="logo" href="#top"><img src="img/logo.png" alt="のぞみコンサルティング株式会社"></a>
     <nav id="gnav">
       <a href="#services">サービス</a>
-      <a href="#concept">強み</a>
+      <a href="#strengths">強み</a>
       <a href="#achievements">実績</a>
       <a href="#profile">代表紹介</a>
       <a href="#flow">ご相談の流れ</a>
-      <a href="#news">お知らせ</a>
       <a href="#company">会社概要</a>
       <a class="cta" href="#contact">お問い合わせ</a>
     </nav>
@@ -377,144 +76,220 @@ footer .lk{display:flex;gap:20px}
 
 <main id="top">
 
-<!-- HERO -->
-<section class="hero" aria-label="成果を喜び合うチーム">
+<style>
+.hero{padding:0;background:#fff}
+.hero .in{display:grid;grid-template-columns:1fr 1fr;min-height:620px}
+.hero .txt{display:flex;flex-direction:column;justify-content:center;padding:72px 56px 72px max(24px,calc((100vw - 1140px)/2 + 24px))}
+.hero .eyebrow{display:inline-block;align-self:flex-start;background:var(--navy);color:#fff;font-size:14px;font-weight:700;padding:6px 14px;letter-spacing:.06em}
+.hero h1{font-size:clamp(36px,4.1vw,56px);font-weight:900;line-height:1.35;color:var(--navy);margin:26px 0 24px;letter-spacing:.02em}
+.hero h1 .nw{white-space:nowrap}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--yellow) 62%,var(--yellow) 94%,transparent 94%)}
+.hero .lead{font-size:16.5px;line-height:1.95;font-weight:500}
+.hero .btns{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
+.hero .ph{background:url(img/hero-team.jpg) 62% 30%/cover no-repeat;position:relative}
+.hero .ph:before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:var(--yellow)}
+.stats{background:var(--navy);color:#fff;padding:0}
+.stats .in{display:grid;grid-template-columns:repeat(4,1fr);max-width:1140px;margin:0 auto;padding:0 24px}
+.stats .s{padding:30px 0 32px 28px;border-left:1px solid rgba(255,255,255,.16)}
+.stats .s:first-child{border-left:0;padding-left:0}
+.stats .n{font-size:48px;line-height:1;color:#fff}
+.stats .n small{font-family:"Zen Kaku Gothic New";font-size:14px;font-weight:700;color:var(--yellow);margin-left:6px}
+.stats .l{font-size:13px;color:rgba(255,255,255,.8);margin-top:10px}
+@media(max-width:900px){
+  .hero .in{grid-template-columns:1fr;min-height:0}
+  .hero .ph{height:260px;order:-1}
+  .hero .ph:before{width:auto;height:8px;top:auto;right:0}
+  .hero .txt{padding:36px 18px 44px}
+  .hero h1{font-size:33px;margin:18px 0}
+  .hero h1 .nw{white-space:normal}
+  .hero .lead{font-size:15px}
+  .hero .btns{flex-direction:column}
+  .stats .in{grid-template-columns:1fr 1fr;padding:0 18px}
+  .stats .s{padding:22px 0 22px 16px}
+  .stats .s:nth-child(odd){border-left:0;padding-left:0}
+  .stats .s:nth-child(n+3){border-top:1px solid rgba(255,255,255,.16)}
+  .stats .n{font-size:38px}
+}
+</style>
+<section class="hero" aria-label="トップ">
   <div class="in">
     <div class="txt">
       <p class="eyebrow">中小企業の新しい挑戦を応援します。</p>
       <h1><span class="nw">新しい商品・<br class="sp">サービスを、</span><br><em>“売れる事業”</em>に。</h1>
-      <p class="lead">事業計画づくりから、営業・販促まで。<br><b>中小企業診断士・MBAの代表</b>が、<br class="sp">アイデアを事業として形にするまで伴走します。</p>
+      <p class="lead">新規事業・新商品の立ち上げから、営業・販促まで。<br class="pc">アイデアが事業として形になるまで伴走します。</p>
       <div class="btns">
         <a class="btn pri" href="#contact">ご相談・お問い合わせ</a>
-        <a class="btn sec" href="#seminar">セミナー・研修のご依頼</a>
+        <a class="btn ol" href="#seminar">セミナー・研修のご依頼</a>
       </div>
     </div>
-    <div class="hstats">
-      <div class="s"><div class="n">200<small>件以上</small></div><div class="l">年間の起業・経営相談</div></div>
-      <div class="s"><div class="n">100<small>回以上</small></div><div class="l">セミナー・研修の登壇（2018年〜）</div></div>
-      <div class="s"><div class="n">50<small>団体以上</small></div><div class="l">自治体・支援機関・大学・企業</div></div>
-      <div class="s"><div class="n">15<small>億円以上</small></div><div class="l">資金調達支援（累計）</div></div>
-    </div>
+    <div class="ph" role="img" aria-label="成果を喜び合うチーム"></div>
   </div>
 </section>
+<div class="stats">
+  <div class="in">
+    <div class="s"><div class="n num">200<small>件以上</small></div><div class="l">年間の起業・経営相談</div></div>
+    <div class="s"><div class="n num">100<small>回以上</small></div><div class="l">セミナー・研修の登壇</div></div>
+    <div class="s"><div class="n num">50<small>団体以上</small></div><div class="l">自治体・支援機関・大学・企業</div></div>
+    <div class="s"><div class="n num">15<small>億円以上</small></div><div class="l">資金調達支援（累計）</div></div>
+  </div>
+</div>
 
-<!-- PROBLEMS -->
+<style>
+.problems{background:var(--bg)}
+.pcards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pcard{background:#fff;padding:34px 30px 30px;display:flex;flex-direction:column;border-top:4px solid var(--navy)}
+.pcard h3{font-size:19px;font-weight:700;color:var(--navy);line-height:1.6}
+.pcard p{margin-top:14px;font-size:14.5px;color:var(--sub);flex:1}
+.pcard a{margin-top:20px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;font-weight:700;color:var(--blue)}
+.pclose{text-align:center;margin-top:48px;font-size:22px;font-weight:700;color:var(--navy)}
+.pclose mark{background:linear-gradient(transparent 62%,var(--ylt) 62%);color:inherit}
+@media(max-width:900px){.pcards{grid-template-columns:1fr}.pclose{font-size:18px}}
+</style>
 <section class="problems">
   <div class="wrap">
-    <div class="hd c"><span class="en">Problems</span><span class="ja">お悩み</span><h2>こんなお悩みはありませんか？</h2></div>
+    <div class="hd c"><span class="en">Problems</span><h2>こんなお悩みは<br class="sp">ありませんか？</h2></div>
     <div class="pcards">
-      <div class="pcard"><div class="q">新しい商品・サービスを、<br>事業として形にしたい。</div><p>アイデアはあるけれど、誰に・何を・どう届けるかが整理できていない。事業計画に落とし込めず、なかなか一歩目が踏み出せない。</p><a class="pto" href="#d1">→ 01 新規事業・新商品の立ち上げ支援</a></div>
-      <div class="pcard"><div class="q">いい商品なのに、<br>魅力が伝わらない。</div><p>商品やサービスには自信があるのに、ホームページや営業資料で強みが伝わらず、売上や新しい販路につながっていない。</p><a class="pto" href="#d2">→ 02 営業・販促支援</a></div>
-      <div class="pcard"><div class="q">事業計画やプレゼンで、<br>思いがうまく伝わらない。</div><p>金融機関や取引先、社内の関係者に事業の魅力を伝えたいのに、事業計画書やプレゼン資料がうまくまとまらない。協力や応援を得るチャンスを逃している。</p><a class="pto" href="#concept">→ アイデアを「伝わる計画」にする</a></div>
+      <div class="pcard"><h3>新しい商品・サービスを、<br>事業として形にしたい。</h3><p>アイデアはあるけれど、誰に・何を・どう届けるかが整理できず、一歩目が踏み出せない。</p><a href="#s1">→ 新規事業・新商品の立ち上げ支援</a></div>
+      <div class="pcard"><h3>いい商品なのに、<br>魅力が伝わらない。</h3><p>商品には自信があるのに、営業資料やホームページで強みが伝わらず、売上や販路につながらない。</p><a href="#s2">→ 営業・販促支援</a></div>
+      <div class="pcard"><h3>事業計画やプレゼンで、<br>思いがうまく伝わらない。</h3><p>金融機関や取引先に事業の魅力を伝えたいのに、事業計画書やプレゼン資料がまとまらない。</p><a href="#s1">→ 新規事業・新商品の立ち上げ支援</a></div>
     </div>
-    <div class="pclose"><span>そのお悩み、まずはお聞かせください。</span><strong><mark>アイデアを“売れる事業”にするまで</mark>、<br class="sp">一緒に進めます。</strong></div>
+    <p class="pclose"><mark>アイデアを“売れる事業”にするまで</mark>、<br class="sp">一緒に進めます。</p>
   </div>
 </section>
 
-<!-- SERVICES -->
+<style>
+.svc .intro{max-width:760px}
+.scard{display:grid;grid-template-columns:360px 1fr;background:#fff;border:1px solid var(--line);margin-bottom:24px}
+.scard .ph{background-size:cover;background-position:center;min-height:100%}
+.scard .body{padding:38px 42px}
+.scard .no{font-family:Barlow,sans-serif;font-weight:600;font-size:15px;color:var(--blue)}
+.scard h3{font-size:25px;font-weight:900;color:var(--navy);line-height:1.4;margin-top:2px}
+.scard .catch{font-weight:700;margin:12px 0 18px}
+.scard ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 24px;border-top:1px solid var(--line)}
+.scard li{font-size:14.5px;padding:11px 0 11px 20px;border-bottom:1px solid var(--line);position:relative}
+.scard li:before{content:"";position:absolute;left:2px;top:20px;width:8px;height:8px;background:var(--yellow)}
+.scard .links{display:flex;gap:24px;flex-wrap:wrap;margin-top:24px}
+.scard .links a{font-weight:700;font-size:14.5px;color:var(--navy);border-bottom:2px solid var(--yellow);padding-bottom:3px}
+.jk{display:grid;grid-template-columns:200px 1fr auto;gap:28px;align-items:center;background:#fbf2f6;padding:24px 30px;margin-top:8px}
+.jk img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.jk .k{font-size:13px;font-weight:700;color:#b9486f}
+.jk h3{font-size:21px;font-weight:900;color:#4a2c5a;margin:2px 0 4px}
+.jk p{font-size:14.5px;color:var(--sub)}
+.jk .btn{background:#4a2c5a;color:#fff;white-space:nowrap}
+@media(max-width:900px){.scard{grid-template-columns:1fr}.scard .ph{height:200px}.scard .body{padding:26px 20px}.scard h3{font-size:21px}.scard ul{grid-template-columns:1fr}.jk{grid-template-columns:1fr;gap:14px;padding:20px}}
+</style>
 <section class="svc" id="services">
-  <div class="wrap grid">
-    <div class="side">
-      <div class="hd" style="margin:0"><span class="en">Services</span><span class="ja">3つのサービス</span></div>
-      <h2>アイデアを、<br>3つのサービスで<br>事業にする。</h2>
-    </div>
-    <div>
-      <p style="color:var(--sub);margin-bottom:26px">中小企業・スタートアップの経営者の方、セミナーや専門家派遣を企画する自治体・支援機関のご担当者の方へ。新しい商品・サービスを事業にするまでを、3つのサービスでお手伝いします。</p>
-      <div class="slist">
-        <a class="sitem" href="#d1"><span class="no">01</span><div><h3>新規事業・新商品の立ち上げ支援</h3><p>アイデアの整理から、商品・サービスのコンセプトづくり、事業計画書・プレゼン資料の作成、実行まで伴走します。</p></div><span class="ar">→</span></a>
-        <a class="sitem" href="#d2"><span class="no">02</span><div><h3>営業・販促支援</h3><p>商品・サービスの強みを整理し、販路開拓の戦略づくりから、営業資料・ホームページなど販促物の改善まで支援します。</p></div><span class="ar">→</span></a>
-        <a class="sitem" href="#seminar"><span class="no">03</span><div><h3>セミナー・研修</h3><p>創業、事業計画、営業・販路開拓、プレゼンなどをテーマに、自治体・支援機関・大学・企業で登壇。登壇実績は100回以上です。</p></div><span class="ar">→</span></a>
-      </div>
-      <div class="jk">
-        <img src="img/meeting.jpg" alt="意見を出し合う女性社員たち">
-        <div><span class="k">中小企業の女性活躍コンサルティング</span><h3>女性の視点を、会社の力に。</h3><p>女性の視点を活かした、新しい商品・サービスづくりを支援します。</p></div>
-        <a class="btn" href="https://xn--vusw9m87l4o6a.jp/">専用サイトへ</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONCEPT -->
-<section class="concept" id="concept">
-  <div class="wrap grid">
-    <div>
-      <div class="hd" style="margin:0"><span class="en">The Concept</span><span class="ja">のぞみコンサルティングの強み</span></div>
-      <p class="lead">アイデアを考えて終わりにしない。<br>事業になるまで、ワンストップで。</p>
-      <p class="sub">経営計画づくりから、実施体制の構築、ブランディング、営業・販促まで一貫して支援します。</p>
-      <div class="clist">
-        <div class="ci"><span class="no">01</span><div><h3>営業・マーケティングの実務経験</h3><p>中小企業の経営者向けの法人営業・マーケティングに9年間携わり、3,000人を超える社長と向き合ってきました。形のないサービスを売ってきた経験から、女性向けの商品も含め、魅力が伝わる売り方を考えます。</p></div></div>
-        <div class="ci"><span class="no">02</span><div><h3>アイデアを「伝わる計画」にする</h3><p>アイデアだけで終わらせず、第三者に響く事業計画書やプレゼン資料に落とし込みます。融資やビジネスプランコンテストなど、事業の必要性を伝える場面で、数多くの実績があります。</p></div></div>
-        <div class="ci"><span class="no">03</span><div><h3>計画で終わらず、実行まで</h3><p>計画をつくって終わりではなく、実行まで伴走します。弁護士・弁理士・税理士・社労士などの専門家や企業とのネットワークを活かし、事業の成長に必要な相手をおつなぎします。</p></div></div>
-      </div>
-    </div>
-    <div class="big">
-      <p>挑戦が、<br>事業として<br>動き出す。</p>
-      <span>アイデアを、選ばれる商品・サービスへ。</span>
-    </div>
-  </div>
-  <div class="wm">Nozomi Consulting</div>
-</section>
-
-<!-- SERVICE DETAILS -->
-<section class="details">
   <div class="wrap">
-    <div class="hd"><span class="en">Service Details</span><span class="ja">サービス詳細</span><p>経営者の方との対話を起点に、会社ごとに必要な支援内容をカスタマイズします。</p></div>
+    <div class="hd"><span class="en">Services</span><h2>サービス</h2><p class="intro">中小企業・スタートアップの経営者の方、セミナーや専門家派遣を企画する自治体・支援機関の方からご依頼をいただいています。</p></div>
 
-    <div class="dcard" id="d1">
+    <div class="scard" id="s1">
+      <div class="ph" style="background-image:url(img/facilitation.jpg)"></div>
       <div class="body">
-        <div class="top"><span class="no">01</span><div><span class="tg"><b>MAIN SERVICE</b>New Business</span><h3>新規事業・新商品の立ち上げ支援</h3></div></div>
-        <p class="desc">創業や新規事業・新商品の立ち上げに向けて、アイデアの整理から事業計画づくり、実行までをサポートします。</p>
-        <div class="res"><div><b>1,300<small>件以上</small></b>新しい事業・商品・サービスの立ち上げ相談</div></div>
+        <span class="no">01</span><h3>新規事業・新商品の立ち上げ支援</h3>
+        <p class="catch">アイデアを、選ばれる商品・サービスと事業計画に。</p>
         <ul>
           <li>アイデアの整理・ターゲットの明確化</li>
           <li>商品・サービスのコンセプトづくり</li>
           <li>事業計画・経営計画の策定</li>
-          <li>第三者に伝わる事業計画書・プレゼン資料の作成</li>
-          <li>融資・ビジネスプランコンテストに向けた準備</li>
+          <li>事業計画書・プレゼン資料の作成</li>
+          <li>融資・ビジネスプランコンテストの準備</li>
           <li>実行体制・スケジュールの構築</li>
         </ul>
         <div class="links"><a href="#contact">立ち上げ支援のご相談</a></div>
       </div>
-      <div class="ph" style="background-image:url(img/idea.jpg)"></div>
     </div>
 
-    <div class="dcard" id="d2">
+    <div class="scard" id="s2">
+      <div class="ph" style="background-image:url(img/cocreate.jpg)"></div>
       <div class="body">
-        <div class="top"><span class="no">02</span><div><span class="tg">Sales &amp; Marketing</span><h3>営業・販促支援</h3></div></div>
-        <p class="desc">商品やサービスの強みを整理し、お客さまに「伝わる・売れる」しくみづくりを支援します。</p>
+        <span class="no">02</span><h3>営業・販促支援</h3>
+        <p class="catch">強みが伝わる売り方で、販路を広げる。</p>
         <ul>
           <li>強み・提供価値の整理</li>
-          <li>マーケティング・販促の企画</li>
           <li>販路開拓の戦略づくり</li>
+          <li>営業資料・提案書の作成</li>
+          <li>マーケティング・販促の企画</li>
           <li>ブランディング・見せ方の改善</li>
-          <li>営業資料・提案書の作成支援</li>
-          <li>ホームページ・チラシなど販促物の改善</li>
+          <li>ホームページ・チラシの改善</li>
         </ul>
-        <div class="links"><a href="#contact">営業・販促支援のご相談</a></div>
+        <div class="links"><a href="#contact">営業・販促のご相談</a></div>
       </div>
-      <div class="ph" style="background-image:url(img/cocreate.jpg)"></div>
     </div>
 
-    <div class="dcard" id="seminar">
-      <div class="body">
-        <div class="top"><span class="no">03</span><div><span class="tg">Seminar &amp; Training</span><h3>セミナー・研修</h3></div></div>
-        <p class="desc">創業・起業、事業計画づくり、営業・販路開拓、プレゼンなどをテーマに、中小企業の経営者や起業を目指す方に向けたセミナー・研修を行っています。受講者がご自身の事業に置き換えて考えられる、実践的な内容が得意です。</p>
-        <div class="res"><div><b>100<small>回以上</small></b>セミナー・研修の登壇（2018年〜）</div><div><b>50<small>団体以上</small></b>自治体・支援機関・大学・企業</div></div>
-        <p class="sh">主なテーマ</p>
-        <div class="tags"><span>創業・起業</span><span>事業計画づくり</span><span>新商品・新サービスの企画</span><span>販路開拓・営業</span><span>プレゼン・伝え方</span><span>経営の数字</span><span>女性活躍</span></div>
-        <p class="sh">主な登壇先</p>
-        <div class="tags"><span>東京都中小企業振興公社（TOKYO創業ステーション）</span><span>東京商工会議所</span><span>各地の商工会議所・商工会</span><span>神奈川産業振興センター</span><span>法政大学経営大学院</span><span>東証プライム・スタンダード上場企業</span></div>
-        <div class="links"><a href="https://xn--vusw9m87l4o6a.jp/#nzjk-seminar">女性活躍セミナー・研修メニュー</a><a href="#contact">講師のご依頼はこちら</a></div>
-      </div>
+    <div class="scard" id="seminar">
       <div class="ph" style="background-image:url(img/seminar-speaker.jpg)"></div>
+      <div class="body">
+        <span class="no">03</span><h3>セミナー・研修</h3>
+        <p class="catch">起業を目指す方や中小企業向けに、すぐ実務に活かせるセミナー・研修を。</p>
+        <ul>
+          <li>創業・起業</li>
+          <li>事業計画づくり</li>
+          <li>新商品・新サービスの企画</li>
+          <li>販路開拓・営業</li>
+          <li>プレゼン・伝え方</li>
+          <li>経営の数字</li>
+        </ul>
+        <div class="links"><a href="#contact">講師のご依頼</a><a href="https://xn--vusw9m87l4o6a.jp/#nzjk-seminar">女性活躍セミナー・研修</a></div>
+      </div>
+    </div>
+
+    <div class="jk">
+      <img src="img/meeting.jpg" alt="意見を出し合う女性社員たち">
+      <div><span class="k">中小企業の女性活躍コンサルティング</span><h3>女性の視点を、会社の力に。</h3><p>女性の視点を活かした、新しい商品・サービスづくりを支援します。</p></div>
+      <a class="btn" href="https://xn--vusw9m87l4o6a.jp/">専用サイトへ</a>
     </div>
   </div>
 </section>
 
-<!-- ACHIEVEMENTS -->
+<style>
+.str{background:var(--navy);color:#fff}
+.str .hd .en{color:var(--yellow)}
+.str .hd h2{color:#fff}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sg{background:rgba(255,255,255,.06);border-top:4px solid var(--yellow);padding:32px 30px}
+.sg .n{font-size:40px;line-height:1;color:var(--yellow)}
+.sg h3{font-size:20px;font-weight:900;margin:16px 0 12px;line-height:1.5}
+.sg p{font-size:14.5px;color:rgba(255,255,255,.85)}
+@media(max-width:900px){.sgrid{grid-template-columns:1fr}}
+</style>
+<section class="str" id="strengths">
+  <div class="wrap">
+    <div class="hd"><span class="en">Strengths</span><h2>のぞみコンサルティングの強み</h2></div>
+    <div class="sgrid">
+      <div class="sg"><span class="n num">01</span><h3>営業・マーケティングの<br class="pc">実務経験</h3><p>中小企業の経営者向けの法人営業・マーケティングに9年間携わり、3,000人を超える社長と向き合ってきました。形のないサービスを売ってきた経験から、魅力が伝わる売り方を考えます。</p></div>
+      <div class="sg"><span class="n num">02</span><h3>アイデアを<br class="pc">「伝わる計画」にする</h3><p>アイデアだけで終わらせず、第三者に響く事業計画書やプレゼン資料に落とし込みます。融資やビジネスプランコンテストなど、事業の必要性を伝える場面で、数多くの実績があります。</p></div>
+      <div class="sg"><span class="n num">03</span><h3>計画で終わらず、<br class="pc">実行まで</h3><p>計画をつくって終わりではなく、実行まで伴走します。弁護士・弁理士・税理士・社労士などの専門家や企業とのネットワークを活かし、事業の成長に必要な相手をおつなぎします。</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ach .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.ach .photos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ach .photos figure:first-child{grid-column:1/3}
+.ach figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.ach figcaption{font-size:12.5px;color:var(--sub);margin-top:6px}
+.ach h3{font-size:15px;font-weight:700;color:var(--navy);margin:0 0 12px;padding-left:12px;border-left:4px solid var(--yellow);line-height:1.4}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.chips span{background:var(--bg);padding:7px 13px;font-size:13.5px;font-weight:500}
+.fig{display:flex;gap:36px;margin-bottom:30px}
+.fig .n{font-size:36px;color:var(--navy);line-height:1}
+.fig .n small{font-family:"Zen Kaku Gothic New";font-size:13px;font-weight:700;margin-left:3px}
+.fig .l{font-size:13px;color:var(--sub);margin-top:6px}
+.recent{list-style:none;border-top:1px solid var(--line)}
+.recent li{padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px;font-weight:500}
+.recent li span{display:block;font-size:12.5px;color:var(--sub);font-weight:400}
+details.more{margin-top:16px}
+details.more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--blue);list-style:none}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary:after{content:" ＋"}
+details.more[open] summary:after{content:" －"}
+details.more ul{list-style:none;margin-top:12px;font-size:13px;color:var(--sub);line-height:1.9;max-height:360px;overflow:auto;padding-right:8px}
+@media(max-width:900px){.ach .grid{grid-template-columns:1fr;gap:32px}.fig{gap:24px;flex-wrap:wrap}}
+</style>
 <section class="ach" id="achievements">
   <div class="wrap">
-    <div class="hd c"><span class="en">Achievements</span><span class="ja">実績</span><h2>公的機関・大学・企業とともに、<br class="sp">挑戦を支えてきました。</h2></div>
+    <div class="hd"><span class="en">Achievements</span><h2>実績</h2></div>
     <div class="grid">
       <div class="photos">
         <figure><img src="img/seminar-group.jpg" alt="セミナー・交流会の集合写真"><figcaption>セミナー・交流会の様子</figcaption></figure>
@@ -522,12 +297,10 @@ footer .lk{display:flex;gap:20px}
         <figure><img src="img/josei-kigyo-zemi.jpg" alt="女性起業ゼミ"><figcaption>TOKYO創業ステーション「女性起業ゼミ」講師</figcaption></figure>
       </div>
       <div>
-        <h3>主な登壇・支援実績先</h3>
+        <h3>主な取引先・登壇先</h3>
         <div class="chips"><span>東京都</span><span>東京都中小企業振興公社</span><span>東京商工会議所</span><span>神奈川産業振興センター</span><span>横浜企業経営支援財団</span><span>相模原市産業振興財団</span><span>大田区産業振興財団</span><span>法政大学経営大学院</span><span>学習院さくらアカデミー</span><span>東京都中小企業診断士協会</span><span>東証プライム・スタンダード上場企業</span><span>各地の商工会議所・商工会</span></div>
         <h3>立ち上げ支援</h3>
-        <div class="fund"><div><div class="n">1,300<small>件以上</small></div><div class="l">新しい事業・商品・サービスの立ち上げ相談</div></div><div><div class="n">1,000<small>人以上</small></div><div class="l">女性の相談・セミナー受講</div></div></div>
-        <h3>資金調達支援</h3>
-        <div class="fund"><div><div class="n">1,500<small>件以上</small></div><div class="l">ご相談件数</div></div><div><div class="n">15<small>億円以上</small></div><div class="l">累計の資金調達額</div></div></div>
+        <div class="fig"><div><div class="n num">1,300<small>件以上</small></div><div class="l">新しい事業・商品・サービスの立ち上げ相談</div></div><div><div class="n num">1,000<small>人以上</small></div><div class="l">女性の相談・セミナー受講</div></div></div>
         <h3>メディア掲載</h3>
         <div class="chips"><span>産経新聞</span><span>TOKYO SMECAニュース</span><span>日本中小企業診断士協会連合会</span></div>
         <h3>最近の主な登壇</h3>
@@ -590,44 +363,39 @@ footer .lk{display:flex;gap:20px}
   </div>
 </section>
 
-<!-- VOICE (draft) -->
-VOICE (draft) 
-<section class="voice">
-  <div class="wrap">
-    <div class="hd c"><span class="en">Voice</span><span class="ja">お客さまの声</span></div>
-    <div class="draft"><b>【下書き】お客さまの声・受講者の感想</b>経営者の方2〜3名のコメント（会社名・お名前の掲載可否も）と、セミナー受講者の感想をいただければ、ここに掲載します。<br>※素材がそろうまでは、このセクションは非表示にします。</div>
-  </div>
-</section>
-
-<!-- MESSAGE -->
-<section class="msg">
-  <div class="wrap grid">
-    <div>
-      <div class="hd" style="margin:0"><span class="en">Message</span><span class="ja">代表メッセージ</span></div>
-      <h2>もっとワクワクする<br>未来に向けて</h2>
-      <p>ビジネスには、成長と変化のライフサイクルがあると言われます。特に「創業期」や「成長期」は、新しい挑戦の連続です。</p>
-      <p>のぞみコンサルティングは、創業期や成長段階にある企業が直面する課題に寄り添い、その解決をサポートしています。支援を行う中で特に大切にしているのは、対話を通じて思考を整理し、次に進むべき道を一緒に見つけることです。</p>
-      <p>限りない可能性を秘めた未来に向けて、夢をカタチにするお手伝いができれば幸いです。</p>
-      <div class="sign">のぞみコンサルティング株式会社 代表取締役<b>廣野 希</b></div>
-    </div>
-  </div>
-</section>
-
-<!-- PROFILE -->
+<style>
+.profile{background:var(--bg)}
+.profile .grid{display:grid;grid-template-columns:300px 1fr;gap:56px}
+.profile .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.profile .role{font-size:13.5px;color:var(--sub);margin-top:16px}
+.profile .nm{font-size:28px;font-weight:900;color:var(--navy);letter-spacing:.12em}
+.profile .nm small{font-size:13px;letter-spacing:.04em;color:var(--sub);margin-left:10px;font-weight:500}
+.sns{display:flex;gap:18px;margin-top:14px;font-size:14px;font-weight:700;color:var(--navy)}
+.sns a{border-bottom:2px solid var(--yellow)}
+.profile p{font-size:15px;margin-bottom:12px}
+.tl{list-style:none;margin:26px 0;border-left:2px solid var(--line)}
+.tl li{display:grid;grid-template-columns:90px 1fr;gap:14px;padding:8px 0 8px 22px;position:relative;font-size:14.5px}
+.tl li:before{content:"";position:absolute;left:-6px;top:16px;width:10px;height:10px;background:var(--yellow)}
+.tl li b{font-family:Barlow,sans-serif;font-weight:600;color:var(--navy)}
+.quals{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;list-style:none;background:#fff;padding:22px 26px;font-size:14px}
+.quals li{padding-left:14px;position:relative}
+.quals li:before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;background:var(--navy)}
+@media(max-width:900px){.profile .grid{grid-template-columns:1fr;gap:32px}.profile .pic{max-width:240px}.quals{grid-template-columns:1fr}.tl li{grid-template-columns:76px 1fr}}
+</style>
 <section class="profile" id="profile">
-  <div class="wrap grid">
-    <div class="pic">
-      <img src="img/profile.jpg" alt="代表取締役 廣野希">
-      <p class="role">のぞみコンサルティング株式会社<br>代表取締役／中小企業診断士</p>
-      <p class="nm">廣野 希<small>ひろの のぞみ</small></p>
-      <div class="sns"><a href="https://x.com/nozomi_kigyo">X</a><a href="#">Facebook</a></div>
-    </div>
-    <div>
-      <div class="hd" style="margin-bottom:28px"><span class="en">Profile</span><span class="ja">代表プロフィール</span></div>
-      <p class="catch">話せば、次の一歩が見えてくる。</p>
-      <p>中小企業の経営者に特化したコンサルティンググループでの、法人営業・マーケティング実務を経て、2018年に経営コンサルタント・中小企業診断士として独立開業。現在は、創業期や成長段階にある企業を中心に、事業づくりをサポート。年間200件を超える起業・経営相談に携わるほか、企業・自治体等でのセミナーや研修など、経営現場に密着した支援を行っている。</p>
-      <p>プライベートでは2児の母。仕事と子育てを両立してきた経験も、女性の視点を活かした商品・サービスづくりや会社づくりの支援に活かしている。「会うと元気になる」と感じてもらえる存在を目指し、一人ひとりに寄り添いながら、前に進むきっかけづくりを大切にしている。</p>
-      <ul class="tl">
+  <div class="wrap">
+    <div class="hd"><span class="en">Profile</span><h2>代表プロフィール</h2></div>
+    <div class="grid">
+      <div class="pic">
+        <img src="img/profile.jpg" alt="代表取締役 廣野希">
+        <p class="role">代表取締役／中小企業診断士</p>
+        <p class="nm">廣野 希<small>ひろの のぞみ</small></p>
+        <div class="sns"><a href="https://x.com/nozomi_kigyo">X</a><a href="#">Facebook</a></div>
+      </div>
+      <div>
+        <p>創業期や成長段階にある企業を中心に、新しい事業づくりを支援。経営者との対話を通じて考えを整理し、次に進む道を一緒に見つけることを大切にしている。</p>
+        <p>プライベートでは2児の母。仕事と子育てを両立してきた経験も、支援に活かしている。</p>
+        <ul class="tl">
         <li><b>〜2018</b><span>中小企業の経営者に特化したコンサルティンググループで、法人営業・マーケティングに従事</span></li>
         <li><b>2018.04</b><span>のぞみコンサルティング（個人事業）開業</span></li>
         <li><b>2019</b><span>法政大学経営大学院 中小企業診断士養成課程で経営診断実習の指導を開始</span></li>
@@ -636,7 +404,7 @@ VOICE (draft)
         <li><b>2026.04</b><span>法政大学大学院 イノベーション・マネジメント研究科 兼任教員</span></li>
         <li><b>2026</b><span>東京都「女性の活躍推進に向けた職場環境改善プロジェクト」専門家</span></li>
       </ul>
-      <ul class="quals">
+        <ul class="quals">
         <li>中小企業診断士／経営管理修士（MBA）</li>
         <li>中小企業庁 認定経営革新等支援機関（ID：110013008210）</li>
         <li>東京都中小企業振興公社 TOKYO創業ステーション</li>
@@ -644,28 +412,45 @@ VOICE (draft)
         <li>東京都中小企業診断士協会 中央支部所属</li>
         <li>同 プレゼンスキルアップ研究会 副会長</li>
       </ul>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- FLOW -->
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none}
+.steps li{background:var(--bg);padding:26px 24px}
+.steps .n{font-size:15px;color:var(--blue)}
+.steps h3{font-size:18px;font-weight:900;color:var(--navy);margin:4px 0 8px}
+.steps p{font-size:14px;color:var(--sub)}
+.flowcta{text-align:center;margin-top:44px}
+@media(max-width:900px){.steps{grid-template-columns:1fr}}
+</style>
 <section class="flow" id="flow">
   <div class="wrap">
-    <div class="hd c"><span class="en">Flow</span><span class="ja">ご相談の流れ</span><h2>まずは、お話をうかがうところから。</h2></div>
-    <div class="steps">
-      <div class="step"><div class="dot"><i></i></div><span class="en">STEP 1</span><h3>お問い合わせ</h3><p>フォームから、ご相談内容をお気軽にお送りください。</p></div>
-      <div class="step"><div class="dot"><i></i></div><span class="en">STEP 2</span><h3>ご相談・ヒアリング</h3><p>会社の状況や、実現したいことをじっくりうかがいます。</p></div>
-      <div class="step"><div class="dot"><i></i></div><span class="en">STEP 3</span><h3>ご提案・お見積り</h3><p>課題を整理したうえで、支援内容とお見積りをご提案します。</p></div>
-      <div class="step"><div class="dot"><i></i></div><span class="en">STEP 4</span><h3>ご支援スタート</h3><p>優先順位をつけて、一緒に取り組みを進めます。</p></div>
-    </div>
+    <div class="hd c"><span class="en">Flow</span><h2>ご相談の流れ</h2></div>
+    <ol class="steps">
+      <li><span class="n num">STEP 1</span><h3>お問い合わせ</h3><p>フォームから、ご相談内容をお送りください。</p></li>
+      <li><span class="n num">STEP 2</span><h3>ご相談・ヒアリング</h3><p>会社の状況や、実現したいことをうかがいます。</p></li>
+      <li><span class="n num">STEP 3</span><h3>ご提案・お見積り</h3><p>支援内容とお見積りをご提案します。</p></li>
+      <li><span class="n num">STEP 4</span><h3>ご支援スタート</h3><p>優先順位をつけて、一緒に進めます。</p></li>
+    </ol>
     <div class="flowcta"><a class="btn pri" href="#contact">ご相談・お問い合わせ</a></div>
   </div>
 </section>
 
-<!-- NEWS -->
+<style>
+.news{background:var(--bg)}
+.nlist{list-style:none;background:#fff;border-top:1px solid var(--line)}
+.nlist li{display:grid;grid-template-columns:120px 100px 1fr;gap:16px;padding:18px 24px;border-bottom:1px solid var(--line);font-size:14.5px;align-items:baseline}
+.nlist time{font-family:Barlow,sans-serif;font-weight:500;color:var(--sub)}
+.nlist .cat{font-size:12px;font-weight:700;color:var(--navy);background:var(--sky);text-align:center;padding:2px 6px}
+.nlist a:hover{color:var(--blue)}
+@media(max-width:900px){.nlist li{grid-template-columns:1fr auto;padding:16px 18px;gap:4px 12px}.nlist li>a,.nlist li>span:last-child{grid-column:1/3}}
+</style>
 <section class="news" id="news">
   <div class="wrap">
-    <div class="hd c"><span class="en">News</span><span class="ja">お知らせ</span></div>
+    <div class="hd c"><span class="en">News</span><h2>お知らせ</h2></div>
     <ul class="nlist">
       <li><time>2026.12.03</time><span class="cat">活動報告</span><a href="#">法政スタートアップ会 活動報告会・懇親会</a></li>
       <li><time>2026.11.30</time><span class="cat">メディア</span><a href="https://t-smeca.net/202612_jyosai03/">TOKYO SMECAニュース デジタルに掲載されました</a></li>
@@ -676,10 +461,21 @@ VOICE (draft)
   </div>
 </section>
 
-<!-- COMPANY -->
+<style>
+.company .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:start}
+.ctable{width:100%;border-collapse:collapse;font-size:14.5px}
+.ctable th,.ctable td{border-bottom:1px solid var(--line);padding:15px 8px;text-align:left;vertical-align:top}
+.ctable th{width:110px;color:var(--navy);font-weight:700}
+.phil{background:var(--sky);padding:30px}
+.phil .k{font-family:Barlow,sans-serif;font-weight:600;font-size:13px;color:var(--blue);margin-top:18px}
+.phil .k:first-child{margin-top:0}
+.phil p{font-size:14px}
+.phil .vs{font-size:17px;font-weight:700;color:var(--navy)}
+@media(max-width:900px){.company .grid{grid-template-columns:1fr;gap:28px}.ctable th{width:86px}}
+</style>
 <section class="company" id="company">
   <div class="wrap">
-    <div class="hd c"><span class="en">Company</span><span class="ja">会社概要</span></div>
+    <div class="hd c"><span class="en">Company</span><h2>会社概要</h2></div>
     <div class="grid">
       <table class="ctable">
         <tr><th>法人名</th><td>のぞみコンサルティング株式会社</td></tr>
@@ -687,10 +483,8 @@ VOICE (draft)
         <tr><th>所在地</th><td>〒105-0013<br>東京都港区浜松町2丁目2番15号 浜松町ダイヤビル2F</td></tr>
         <tr><th>設立</th><td>2022年2月（2018年4月 個人事業として開業）</td></tr>
         <tr><th>事業内容</th><td>経営コンサルティング事業、営業・販促支援事業、セミナー・研修事業、女性活躍支援事業</td></tr>
-        <tr><th>主な取引先</th><td>東京都中小企業振興公社／東京商工会議所／神奈川産業振興センター／横浜企業経営支援財団／法政大学経営大学院／学習院さくらアカデミー／東証プライム・スタンダード上場企業 ほか</td></tr>
       </table>
       <div class="phil" id="philosophy">
-        <span class="en">Philosophy</span>
         <p class="k">VISION</p><p class="vs">オンリーワンの企業がもっと輝く明日へ</p>
         <p class="k">MISSION</p><p>中小企業・小規模事業者の経営者・従業員の皆様が、オンリーワンの存在として輝き、ステークホルダーから愛される未来を共に実現します。</p>
         <p class="k">VALUE</p><p class="vs">YOUR SMILE FIRST</p><p>お客様の最高の笑顔のために、徹底した顧客視点のサービスを提供します</p>
@@ -699,24 +493,34 @@ VOICE (draft)
   </div>
 </section>
 
-<!-- CONTACT -->
+<style>
+.contact{background:var(--navy);color:#fff}
+.contact .hd .en{color:var(--yellow)}
+.contact .hd h2{color:#fff}
+.contact .hd p{color:rgba(255,255,255,.8)}
+.contact .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.dl{border:1px solid rgba(255,255,255,.3);padding:26px}
+.dl p{font-size:14.5px;margin-bottom:16px;color:rgba(255,255,255,.88)}
+.dl .btn{width:100%;border:2px solid #fff;color:#fff;padding:14px}
+.form{background:#fff;color:var(--ink);padding:34px}
+.form label{display:block;font-size:14px;font-weight:700;margin:14px 0 6px;color:var(--navy)}
+.form label:first-child{margin-top:0}
+.form label i{font-style:normal;background:var(--yellow);font-size:11px;padding:1px 6px;margin-left:6px;color:var(--navy)}
+.form input,.form textarea,.form select{width:100%;border:1px solid var(--line);background:var(--bg);padding:12px;font:inherit;font-size:16px}
+.form textarea{height:130px}
+.form .note{font-size:12.5px;color:var(--sub);margin-top:14px}
+.form button{margin-top:18px;width:100%;border:0;cursor:pointer;font-family:inherit}
+@media(max-width:900px){.contact .grid{grid-template-columns:1fr;gap:28px}.form{padding:24px 18px}}
+</style>
 <section class="contact" id="contact">
   <div class="wrap">
-    <div class="hd"><span class="en">Contact</span><span class="ja">お問い合わせ</span></div>
-    <div class="two">
-      <div class="dl"><p>セミナー・研修のご検討や、社内でのご共有に。<br>会社案内と講師プロフィールをまとめた資料をご用意しています。</p><a class="btn wh" href="#">会社案内・講師プロフィール（PDF）</a></div>
-      <div class="dl"><p>コンサルティングや講師のご依頼は、<br>下記のフォームからお気軽にどうぞ。</p><a class="btn pri" href="#form">お問い合わせフォームへ</a></div>
-    </div>
+    <div class="hd"><span class="en">Contact</span><h2>お問い合わせ</h2><p>コンサルティング、セミナー・研修のご依頼、取材など、お気軽にご連絡ください。2営業日以内にご返信します。</p></div>
     <div class="grid">
-      <div class="info">
-        <p>コンサルティングのご依頼、セミナー・研修のご相談、メディア取材など、お気軽にご連絡ください。</p>
-        <p>お問い合わせへのご返信は、2営業日以内を目安としております。</p>
-        <div class="types"><span>新規事業・新商品の立ち上げのご相談</span><span>営業・販促のご相談</span><span>セミナー・ワークショップのご依頼</span><span>女性活躍コンサルティングのご相談</span><span>取材・その他</span></div>
-      </div>
+      <div class="dl"><p>セミナー・研修のご検討や社内でのご共有に、会社案内と講師プロフィールの資料をご用意しています。</p><a class="btn" href="#">会社案内・講師プロフィール（PDF）</a></div>
       <form class="form" id="form" onsubmit="return false">
         <label>ご相談の種類<i>必須</i></label>
-        <select><option>新規事業・新商品の立ち上げ</option><option>営業・販促</option><option>セミナー・ワークショップのご依頼</option><option>女性活躍コンサルティング</option><option>取材・その他</option></select>
-        <label>会社名（屋号名）</label><input type="text">
+        <select><option>新規事業・新商品の立ち上げ</option><option>営業・販促</option><option>セミナー・研修のご依頼</option><option>女性活躍コンサルティング</option><option>取材・その他</option></select>
+        <label>会社名・団体名</label><input type="text">
         <label>お名前<i>必須</i></label><input type="text">
         <label>メールアドレス<i>必須</i></label><input type="email">
         <label>電話番号</label><input type="tel">
@@ -730,6 +534,12 @@ VOICE (draft)
 
 </main>
 
+<style>
+footer{background:#0c1b33;color:rgba(255,255,255,.8);padding:40px 0;font-size:13px}
+footer .in{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+footer b{color:#fff;font-size:15px}
+footer .lk{display:flex;gap:20px;flex-wrap:wrap}
+</style>
 <footer>
   <div class="wrap in">
     <div><b>のぞみコンサルティング株式会社</b><br>〒105-0013 東京都港区浜松町2丁目2番15号 浜松町ダイヤビル2F</div>
