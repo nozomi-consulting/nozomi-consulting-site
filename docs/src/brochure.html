@@ -79,7 +79,7 @@ h2{font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:17pt;color:v
 .photo2 img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
 .photo2 figcaption{font-size:7.5pt;color:var(--sub);margin-top:1.5mm}
 .rec{list-style:none;border-top:1px solid var(--line)}
-.rec li{padding:1.7mm 0;border-bottom:1px solid var(--line);font-size:8.6pt;font-weight:500;line-height:1.5}
+.rec li{padding:1.1mm 0;border-bottom:1px solid var(--line);font-size:8.6pt;font-weight:500;line-height:1.5}
 .rec li span{display:block;font-size:7.4pt;color:var(--sub);font-weight:400}
 
 /* profile */
@@ -91,9 +91,14 @@ h2{font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:17pt;color:v
 .prof .catchp{font-family:"Shippori Mincho B1",serif;font-size:13pt;font-weight:700;color:var(--navy);margin-bottom:2mm}
 .prof .intro{font-size:9pt;margin-bottom:2mm}
 .tl{list-style:none;border-left:.5mm solid var(--line);margin:1mm 0 2mm}
-.tl li{display:grid;grid-template-columns:12mm 1fr;gap:2mm;padding:.3mm 0 .3mm 4mm;position:relative;font-size:8.2pt;line-height:1.42}
+.tl li{display:grid;grid-template-columns:12mm 1fr;gap:2mm;padding:.2mm 0 .2mm 4mm;position:relative;font-size:7.6pt;line-height:1.36}
 .tl li:before{content:"";position:absolute;left:-1.3mm;top:1.9mm;width:2.1mm;height:2.1mm;background:var(--yellow)}
 .tl b{font-family:Jost;font-weight:500;color:var(--navy)}
+.tl strong{color:var(--navy);font-weight:700}
+.tl li.sub{padding-top:0;padding-bottom:0;font-size:7.1pt;color:var(--sub)}
+.tl li.sub:before{left:-.9mm;top:1.6mm;width:1.3mm;height:1.3mm;background:var(--line)}
+.tl li.sub span{position:relative;padding-left:3mm}
+.tl li.sub span:before{content:"・";position:absolute;left:0}
 .quals{list-style:none;background:var(--bg);padding:2.5mm 4mm;display:grid;grid-template-columns:1fr 1fr;gap:1mm 5mm;font-size:7.8pt;line-height:1.55}
 .quals li{padding-left:2.5mm;position:relative}
 .quals li:before{content:"";position:absolute;left:0;top:2mm;width:1.2mm;height:1.2mm;background:var(--navy)}
@@ -188,7 +193,7 @@ h2{font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:17pt;color:v
 <!-- 4 profile -->
 <section class="page">
   <div class="pad">
-    <div class="hd" style="margin-bottom:5mm"><span class="en">Profile</span><h2>講師プロフィール</h2></div>
+    <div class="hd" style="margin-bottom:3mm"><span class="en">Profile</span><h2>講師プロフィール</h2></div>
     <div class="prof">
       <div class="pic">
         <img src="file:///home/claude/nozomi-consulting-site/img/profile.jpg" alt="廣野希">
@@ -199,19 +204,21 @@ h2{font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:17pt;color:v
         <p class="catchp">話せば、次の一歩が見えてくる。</p>
         <p class="intro">経営者の想いに耳を傾け、対話を通じて、その会社ならではの強みや可能性を引き出すことを大切にしています。<br>会社員時代は約9年間、法人営業・マーケティングに従事。3,000人を超える経営者との出会いを通じて、企業が抱えるさまざまな課題や成長の可能性に触れてきました。2018年に経営コンサルタントとして独立。<br>現在は中小企業診断士・MBAとして、創業、新規事業開発、事業計画策定、営業・マーケティングなど、幅広い経営課題を支援しています。また、大学院での教育活動や、起業家・専門家がつながるコミュニティづくりにも取り組んでいます。<br>経営者の想いを大切に、アイデアを具体的な事業へ。構想から実現まで、一社一社に寄り添い伴走します。</p>
         <ul class="tl">
-          <li><b>2008</b><span>中小企業の経営者に向けた、法人向け無形サービスのコンサルティング営業に従事（社長賞を受賞）。のちにマーケティング部で、オンラインからオフラインまでさまざまな媒体を組み合わせた集客戦略と、営業の仕組みづくりを担当</span></li>
+          <li><b>2008</b><span>中小企業の経営者に向けた、法人向け無形サービスのコンサルティング営業に従事し、社長賞を受賞。のちにマーケティング部門で、オンラインとオフラインを組み合わせた集客戦略と、営業の仕組みづくりを担当</span></li>
           <li><b>2017</b><span>法政大学経営大学院 イノベーション・マネジメント研究科 修了（MBA）</span></li>
-          <li><b>2018</b><span>中小企業診断士として独立。横浜企業経営支援財団で、女性起業家向けシェアオフィスのインキュベーション・マネージャーを務める（〜2020）</span></li>
-          <li><b>2018</b><span>各地の商工会議所・商工会で、中小企業の創業・新規事業の立ち上げの相談に対応。50社以上の経営革新計画の策定を支援（〜現在）</span></li>
+          <li><b>2018</b><span><strong>中小企業診断士として独立。</strong>以降、中小企業の創業・新規事業の立ち上げを中心に、公的機関と民間企業の両方で支援を続ける</span></li>
+          <li class="sub"><b></b><span>横浜企業経営支援財団で、女性起業家向けシェアオフィスのインキュベーション・マネージャーを務める（〜2020）</span></li>
+          <li class="sub"><b></b><span>各地の商工会議所・商工会で、創業・新規事業の相談に対応。50社以上の経営革新計画の策定を支援（〜現在）</span></li>
+          <li class="sub"><b></b><span>自治体・支援機関・大学・企業で、創業・新規事業・営業をテーマにしたセミナー・研修に登壇（〜現在）</span></li>
           <li><b>2019</b><span>中小企業診断協会「中小企業診断士の仕事」PR動画コンテスト 優秀賞</span></li>
-          <li><b>2020</b><span>東京都中小企業振興公社 TOKYO創業ステーション プランコンサルタント（相談員）に着任。以降、年間200件超の起業相談・新規事業のご相談対応（現在）</span></li>
+          <li><b>2020</b><span>東京都中小企業振興公社 TOKYO創業ステーション プランコンサルタント（相談員）に着任。以降、年間200件を超える起業・新規事業の相談に対応（〜現在）</span></li>
           <li><b>2021</b><span>中小企業庁 経営革新等支援機関に認定</span></li>
-          <li><b>2022</b><span>のぞみコンサルティング株式会社 設立</span></li>
+          <li><b>2022</b><span>のぞみコンサルティング株式会社 設立。民間企業の新規事業・営業支援のコンサルティングや、社員研修へと活動を広げる</span></li>
           <li><b>2026</b><span>法政大学大学院 兼任教員（MBA「スタートアップの創業からIPOまで」担当）／東京都「女性の活躍推進に向けた職場環境改善プロジェクト」専門家</span></li>
         </ul>
       </div>
     </div>
-    <ul class="quals" style="margin:1mm 0 4mm">
+    <ul class="quals" style="margin:1mm 0 2.5mm">
       <li>中小企業診断士／経営管理修士（MBA）</li>
       <li>中小企業庁 認定経営革新等支援機関（ID：110013008210）</li>
       <li>東京都中小企業振興公社 TOKYO創業ステーション プランコンサルタント</li>
