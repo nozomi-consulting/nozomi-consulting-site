@@ -243,7 +243,15 @@ details.pmore[open] summary{margin-bottom:36px}
 .ncol time{display:block;font-family:"Cormorant Garamond",serif;font-size:15px;color:var(--sub)}
 .ncol a:hover{color:var(--blue)}
 /* company */
-.company .grid{display:block;max-width:820px;margin:0 auto}
+.company .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+.phil img{width:56px;height:56px;margin-bottom:14px}
+.phil details{margin-top:22px;border-top:1px solid var(--sky2);padding-top:14px}
+.phil summary{cursor:pointer;list-style:none;font-size:13px;font-weight:700;color:var(--blue)}
+.phil summary::-webkit-details-marker{display:none}
+.phil summary:after{content:" ＋"}.phil details[open] summary:after{content:" －"}
+.phil ol{list-style:none;margin-top:10px}
+.phil ol li{font-size:13px;padding:8px 0;border-bottom:1px solid var(--sky2)}
+.phil ol b{display:block;color:var(--navy);font-size:14px}
 .ctable{width:100%;border-collapse:collapse;font-size:14px}
 .ctable th,.ctable td{border-bottom:1px solid var(--line);padding:16px 8px;text-align:left;vertical-align:top}
 .ctable th{width:110px;color:var(--navy);font-weight:700}
@@ -353,8 +361,8 @@ footer .lk{display:flex;gap:20px}
       <a href="#concept">強み</a>
       <a href="#achievements">実績</a>
       <a href="#profile">代表紹介</a>
-      <a href="#philosophy">理念</a>
       <a href="#flow">ご相談の流れ</a>
+      <a href="#company">会社概要</a>
       <a href="#news">お知らせ</a>
       <a class="cta" href="#contact">お問い合わせ</a>
     </nav>
@@ -391,6 +399,19 @@ footer .lk{display:flex;gap:20px}
   </div>
 </div>
 
+<!-- PROBLEMS -->
+<section class="problems">
+  <div class="wrap">
+    <div class="hd c"><span class="en">Problems</span><span class="ja">お悩み</span><h2>こんなお悩みはありませんか？</h2></div>
+    <div class="pcards">
+      <div class="pcard"><div class="q">新しい商品・サービスを、<br>事業として形にしたい。</div><p>アイデアはあるけれど、誰に・何を・どう届けるかが整理できていない。事業計画に落とし込めず、なかなか一歩目が踏み出せない。</p><a class="pto" href="#d1">→ 01 アイデアを、売れる商品・サービスにする</a></div>
+      <div class="pcard"><div class="q">いい商品なのに、<br>魅力が伝わらない。</div><p>商品やサービスには自信があるのに、ホームページや営業資料で強みが伝わらず、売上や新しい販路につながっていない。</p><a class="pto" href="#d2">→ 02 強みが伝わる売り方で、販路を広げる</a></div>
+      <div class="pcard"><div class="q">新しい事業を考える力を、<br>社内に育てたい。</div><p>新規事業や新商品のアイデアが、社内からなかなか出てこない。アイデア出しから事業計画づくりまでを、社員が体験できる研修やワークショップを開きたい。</p><a class="pto" href="#seminar">→ 03 参加型の研修で、新しいアイデアを生む</a></div>
+    </div>
+    <div class="pclose"><span>まずは、いまの状況をお聞かせください。</span><strong><mark>アイデアを“売れる事業”にするまで</mark>、<br class="sp">一緒に進めます。</strong></div>
+  </div>
+</section>
+
 <!-- SERVICES -->
 <section class="svc" id="services">
   <div class="wrap grid">
@@ -401,9 +422,9 @@ footer .lk{display:flex;gap:20px}
     <div>
       <p style="color:var(--sub);margin-bottom:26px">中小企業・スタートアップの経営者や新規事業のご担当者、セミナーを企画する自治体・支援機関の方へ。会社の状況や段階に合わせて、必要な関わり方をご提案します。</p>
       <div class="slist">
-        <a class="sitem" href="#d1"><span class="no">01</span><div><span class="wq">新しい商品・サービスを、事業として形にしたい</span><h3>アイデアを、売れる商品・サービスにする<small class="h3s">新規事業・新商品の立ち上げ支援</small></h3><p>アイデアの整理から、お客さまにとって魅力的な商品・メニューづくり、事業計画まで。新しい事業を形にするプロセスに伴走します。</p></div><span class="ar">→</span></a>
-        <a class="sitem" href="#d2"><span class="no">02</span><div><span class="wq">いい商品なのに、魅力が伝わらない</span><h3>強みが伝わる売り方で、販路を広げる<small class="h3s">販路開拓・営業支援</small></h3><p>商品・サービスの強みを整理し、お客さまに「伝わる・売れる」しくみをつくります。販路開拓から営業活動まで支援します。</p></div><span class="ar">→</span></a>
-        <a class="sitem" href="#seminar"><span class="no">03</span><div><span class="wq">新しい事業を考える力を、社内に育てたい</span><h3>参加型の研修で、新しいアイデアを生む<small class="h3s">セミナー・研修・ワークショップ</small></h3><p>参加者同士が意見を出し合い、新しい商品や売り方のアイデアを一緒に考える、共創型の場をつくります。</p></div><span class="ar">→</span></a>
+        <a class="sitem" href="#d1"><span class="no">01</span><div><h3>アイデアを、売れる商品・サービスにする<small class="h3s">新規事業・新商品の立ち上げ支援</small></h3><p>アイデアの整理から、お客さまにとって魅力的な商品・メニューづくり、事業計画まで。新しい事業を形にするプロセスに伴走します。</p></div><span class="ar">→</span></a>
+        <a class="sitem" href="#d2"><span class="no">02</span><div><h3>強みが伝わる売り方で、販路を広げる<small class="h3s">販路開拓・営業支援</small></h3><p>商品・サービスの強みを整理し、お客さまに「伝わる・売れる」しくみをつくります。販路開拓から営業活動まで支援します。</p></div><span class="ar">→</span></a>
+        <a class="sitem" href="#seminar"><span class="no">03</span><div><h3>参加型の研修で、新しいアイデアを生む<small class="h3s">セミナー・研修・ワークショップ</small></h3><p>参加者同士が意見を出し合い、新しい商品や売り方のアイデアを一緒に考える、共創型の場をつくります。</p></div><span class="ar">→</span></a>
       </div>
       <div class="jk">
         <img src="img/meeting.jpg" alt="意見を出し合う女性社員たち">
@@ -625,35 +646,6 @@ footer .lk{display:flex;gap:20px}
   </div>
 </section>
 
-<!-- PHILOSOPHY -->
-<section class="philo" id="philosophy">
-  <div class="wrap">
-    <div class="hd c"><span class="en">Philosophy</span><span class="ja">理念</span></div>
-    <div class="pl-top">
-      <img src="img/mark.png" alt="のぞみコンサルティングのロゴマーク">
-      <div>
-        <p class="k">経営理念</p>
-        <p class="pl-main">ひらめきと共創で、<br class="sp">人の心を動かす新しい価値を。</p>
-        <p class="pl-sub">ロゴの電球は「ひらめき」、ハートは「人の心」。誰かが生み出した新しいものが、誰かの心を動かし、社会が変わっていく。私たちは、イノベーションと共創（コ・クリエーション）で、そのきっかけをつくります。</p>
-      </div>
-    </div>
-    <details class="pmore"><summary>ビジョン・ミッション・バリュー、行動指針を見る</summary>
-    <div class="pl-grid">
-      <div class="pl-box"><p class="k">VISION</p><p class="vs">オンリーワンの企業がもっと輝く明日へ</p></div>
-      <div class="pl-box"><p class="k">MISSION</p><p>中小企業・小規模事業者の経営者・従業員の皆様が、オンリーワンの存在として輝き、ステークホルダーから愛される未来を共に実現します。</p></div>
-      <div class="pl-box"><p class="k">VALUE</p><p class="vs en2">YOUR SMILE FIRST</p><p>お客様の最高の笑顔のために、徹底した顧客視点のサービスを提供します</p></div>
-    </div>
-    <p class="k c" style="margin-top:56px">行動指針</p>
-    <ol class="pl-act">
-      <li><span>01</span><b>ともに考え、ともにつくる</b><p>答えを渡すのではなく、対話の中から一緒に生み出します。</p></li>
-      <li><span>02</span><b>多様な視点を活かす</b><p>立場や経験の違いを、新しい発想の源にします。</p></li>
-      <li><span>03</span><b>新しいことを、面白がる</b><p>前例のないことこそ、楽しみながら挑戦します。</p></li>
-      <li><span>04</span><b>形になるまで、伴走する</b><p>アイデアで終わらせず、事業として動き出すまで一緒に進みます。</p></li>
-    </ol>
-    </details>
-  </div>
-</section>
-
 <!-- FLOW -->
 <section class="flow" id="flow">
   <div class="wrap">
@@ -696,6 +688,25 @@ footer .lk{display:flex;gap:20px}
         <tr><th>事業内容</th><td>経営コンサルティング事業、営業・販促支援事業、セミナー・研修事業、女性活躍支援事業</td></tr>
         <tr><th>主な取引先</th><td>東京都中小企業振興公社／東京商工会議所／神奈川産業振興センター／横浜企業経営支援財団／法政大学経営大学院／学習院さくらアカデミー／東証プライム・スタンダード上場企業 ほか</td></tr>
       </table>
+      <div class="phil" id="philosophy">
+        <img src="img/mark.png" alt="のぞみコンサルティングのロゴマーク">
+        <p class="k" style="margin-top:0">経営理念</p>
+        <p class="vs">ひらめきと共創で、人の心を動かす新しい価値を。</p>
+        <p class="k">VALUE</p>
+        <span class="en">YOUR SMILE FIRST</span>
+        <p>お客様の最高の笑顔のために、徹底した顧客視点のサービスを提供します</p>
+        <details><summary>ビジョン・ミッション・行動指針を見る</summary>
+          <p class="k">VISION</p><p>オンリーワンの企業がもっと輝く明日へ</p>
+          <p class="k">MISSION</p><p>中小企業・小規模事業者の経営者・従業員の皆様が、オンリーワンの存在として輝き、ステークホルダーから愛される未来を共に実現します。</p>
+          <p class="k">行動指針</p>
+          <ol>
+            <li><b>ともに考え、ともにつくる</b>答えを渡すのではなく、対話の中から一緒に生み出します。</li>
+            <li><b>多様な視点を活かす</b>立場や経験の違いを、新しい発想の源にします。</li>
+            <li><b>新しいことを、面白がる</b>前例のないことこそ、楽しみながら挑戦します。</li>
+            <li><b>形になるまで、伴走する</b>アイデアで終わらせず、事業として動き出すまで一緒に進みます。</li>
+          </ol>
+        </details>
+      </div>
     </div>
   </div>
 </section>
