@@ -51,7 +51,7 @@ def scope_rules(rules):
                 res.append(tinycss2.serialize([r]))
     return res
 
-css = f'{P} .btn{{background:transparent!important;border-radius:0!important;box-shadow:none!important;text-shadow:none!important;line-height:1.5!important;height:auto!important;min-width:0!important}}{P} a:hover,{P} a:focus{{text-decoration:none!important}}\n'
+css = f'{P} .btn{{background:transparent!important;border-radius:0!important;box-shadow:none!important;text-shadow:none!important;line-height:1.5!important;height:auto!important;min-width:0!important}}{P} a:hover,{P} a:focus{{text-decoration:none!important}}{P} small{{display:inline!important}}\n'
 for st in styles:
     rules = tinycss2.parse_stylesheet(st, skip_comments=True, skip_whitespace=True)
     css += ''.join(scope_rules(rules)) + '\n'
