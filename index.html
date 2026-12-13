@@ -17,7 +17,7 @@ img{max-width:100%;display:block}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 .serif{font-family:"Noto Serif JP",serif}
 .en{font-family:"Cormorant Garamond",serif;font-weight:600;letter-spacing:.02em}
-section{padding:110px 0}
+section{padding:96px 0}
 .sp{display:none}
 /* heading */
 .hd{margin-bottom:56px}
@@ -187,6 +187,14 @@ details.more ul{list-style:none;margin-top:12px;font-size:12.5px;color:var(--sub
 .pl-act span{display:block;font-family:"Cormorant Garamond",serif;font-size:26px;color:var(--yellow);font-weight:600;line-height:1}
 .pl-act b{display:block;font-family:"Noto Serif JP",serif;font-size:17px;color:var(--navy);margin:10px 0 6px}
 .pl-act p{font-size:13px;color:var(--sub)}
+.philo{padding-bottom:90px}
+.pl-top{margin-bottom:28px}
+details.pmore{max-width:880px;margin:0 auto}
+details.pmore summary{cursor:pointer;list-style:none;text-align:center;font-size:14px;font-weight:700;color:var(--navy);border:1px solid var(--navy);padding:14px;max-width:420px;margin:0 auto}
+details.pmore summary::-webkit-details-marker{display:none}
+details.pmore summary:after{content:"　＋"}
+details.pmore[open] summary:after{content:"　－"}
+details.pmore[open] summary{margin-bottom:36px}
 /* profile */
 .profile{background:var(--sky)}
 .profile .grid{display:grid;grid-template-columns:320px 1fr;gap:60px}
@@ -557,7 +565,8 @@ footer .lk{display:flex;gap:20px}
   </div>
 </section>
 
-<!-- VOICE (draft) -->
+<!-- VOICE: 素材がそろったら復活
+ VOICE (draft) 
 <section class="voice">
   <div class="wrap">
     <div class="hd c"><span class="en">Voice</span><span class="ja">お客さまの声</span></div>
@@ -565,6 +574,7 @@ footer .lk{display:flex;gap:20px}
   </div>
 </section>
 
+-->
 <!-- MESSAGE -->
 <section class="msg">
   <div class="wrap grid">
@@ -577,33 +587,6 @@ footer .lk{display:flex;gap:20px}
       <p>限りない可能性を秘めた未来に向けて、夢をカタチにするお手伝いができれば幸いです。</p>
       <div class="sign">のぞみコンサルティング株式会社 代表取締役<b>廣野 希</b></div>
     </div>
-  </div>
-</section>
-
-<!-- PHILOSOPHY -->
-<section class="philo" id="philosophy">
-  <div class="wrap">
-    <div class="hd c"><span class="en">Philosophy</span><span class="ja">理念</span></div>
-    <div class="pl-top">
-      <img src="img/mark.png" alt="のぞみコンサルティングのロゴマーク">
-      <div>
-        <p class="k">経営理念</p>
-        <p class="pl-main">ひらめきと共創で、<br class="sp">人の心を動かす新しい価値を。</p>
-        <p class="pl-sub">ロゴの電球は「ひらめき」、ハートは「人の心」。誰かが生み出した新しいものが、誰かの心を動かし、社会が変わっていく。私たちは、イノベーションと共創（コ・クリエーション）で、そのきっかけをつくります。</p>
-      </div>
-    </div>
-    <div class="pl-grid">
-      <div class="pl-box"><p class="k">VISION</p><p class="vs">オンリーワンの企業がもっと輝く明日へ</p></div>
-      <div class="pl-box"><p class="k">MISSION</p><p>中小企業・小規模事業者の経営者・従業員の皆様が、オンリーワンの存在として輝き、ステークホルダーから愛される未来を共に実現します。</p></div>
-      <div class="pl-box"><p class="k">VALUE</p><p class="vs en2">YOUR SMILE FIRST</p><p>お客様の最高の笑顔のために、徹底した顧客視点のサービスを提供します</p></div>
-    </div>
-    <p class="k c" style="margin-top:56px">行動指針</p>
-    <ol class="pl-act">
-      <li><span>01</span><b>ともに考え、ともにつくる</b><p>答えを渡すのではなく、対話の中から一緒に生み出します。</p></li>
-      <li><span>02</span><b>多様な視点を活かす</b><p>立場や経験の違いを、新しい発想の源にします。</p></li>
-      <li><span>03</span><b>新しいことを、面白がる</b><p>前例のないことこそ、楽しみながら挑戦します。</p></li>
-      <li><span>04</span><b>形になるまで、伴走する</b><p>アイデアで終わらせず、事業として動き出すまで一緒に進みます。</p></li>
-    </ol>
   </div>
 </section>
 
@@ -642,6 +625,35 @@ footer .lk{display:flex;gap:20px}
   </div>
 </section>
 
+<!-- PHILOSOPHY -->
+<section class="philo" id="philosophy">
+  <div class="wrap">
+    <div class="hd c"><span class="en">Philosophy</span><span class="ja">理念</span></div>
+    <div class="pl-top">
+      <img src="img/mark.png" alt="のぞみコンサルティングのロゴマーク">
+      <div>
+        <p class="k">経営理念</p>
+        <p class="pl-main">ひらめきと共創で、<br class="sp">人の心を動かす新しい価値を。</p>
+        <p class="pl-sub">ロゴの電球は「ひらめき」、ハートは「人の心」。誰かが生み出した新しいものが、誰かの心を動かし、社会が変わっていく。私たちは、イノベーションと共創（コ・クリエーション）で、そのきっかけをつくります。</p>
+      </div>
+    </div>
+    <details class="pmore"><summary>ビジョン・ミッション・バリュー、行動指針を見る</summary>
+    <div class="pl-grid">
+      <div class="pl-box"><p class="k">VISION</p><p class="vs">オンリーワンの企業がもっと輝く明日へ</p></div>
+      <div class="pl-box"><p class="k">MISSION</p><p>中小企業・小規模事業者の経営者・従業員の皆様が、オンリーワンの存在として輝き、ステークホルダーから愛される未来を共に実現します。</p></div>
+      <div class="pl-box"><p class="k">VALUE</p><p class="vs en2">YOUR SMILE FIRST</p><p>お客様の最高の笑顔のために、徹底した顧客視点のサービスを提供します</p></div>
+    </div>
+    <p class="k c" style="margin-top:56px">行動指針</p>
+    <ol class="pl-act">
+      <li><span>01</span><b>ともに考え、ともにつくる</b><p>答えを渡すのではなく、対話の中から一緒に生み出します。</p></li>
+      <li><span>02</span><b>多様な視点を活かす</b><p>立場や経験の違いを、新しい発想の源にします。</p></li>
+      <li><span>03</span><b>新しいことを、面白がる</b><p>前例のないことこそ、楽しみながら挑戦します。</p></li>
+      <li><span>04</span><b>形になるまで、伴走する</b><p>アイデアで終わらせず、事業として動き出すまで一緒に進みます。</p></li>
+    </ol>
+    </details>
+  </div>
+</section>
+
 <!-- FLOW -->
 <section class="flow" id="flow">
   <div class="wrap">
@@ -652,7 +664,7 @@ footer .lk{display:flex;gap:20px}
       <div class="step"><div class="dot"><i></i></div><span class="en">STEP 3</span><h3>進め方を決める</h3><p>何から一緒に進めるかを整理し、お見積りとあわせてご提案します。</p></div>
       <div class="step"><div class="dot"><i></i></div><span class="en">STEP 4</span><h3>一緒にスタート</h3><p>優先順位をつけて、事業になるまで一緒に取り組みます。</p></div>
     </div>
-    <div class="draft" style="margin-top:48px"><b>【下書き】料金・よくある質問</b>お手本サイトのように料金の目安（顧問・スポット・セミナー講師など）と、よくある質問（オンライン対応、地域、初回相談の費用など）を載せると、問い合わせのハードルが下がります。載せる内容を決めていただければ追加します。</div>
+
     <div class="flowcta"><a class="btn pri" href="#contact">ご相談・お問い合わせ</a></div>
   </div>
 </section>
@@ -661,23 +673,10 @@ footer .lk{display:flex;gap:20px}
 <section class="news" id="news">
   <div class="wrap">
     <div class="hd c"><span class="en">News</span><span class="ja">お知らせ</span></div>
-    <div class="ncols">
-      <div class="ncol"><div class="nh">セミナー・講演</div><ul>
-        <li><time>2026.11.27</time>女性起業ゼミ卒業生限定交流会 全体進行（TOKYO創業ステーション）</li>
-        <li><time>2026.11.12</time>KIPインキュベーション施設入居者向け勉強会（神奈川産業振興センター）</li>
-        <li><time>2026.10.16</time>「JOSAI26の会」ゲスト登壇（東京都中小企業診断士協会 城西支部）</li>
-        <li><time>2026.06.19</time>女性起業ゼミ39期・全8回（TOKYO創業ステーション）</li>
-      </ul></div>
-      <div class="ncol"><div class="nh">メディア掲載</div><ul>
-        <li><time>2026.11.30</time><a href="https://t-smeca.net/202612_jyosai03/">TOKYO SMECAニュース デジタルに掲載されました</a></li>
-        <li><time>2025.05.29</time>産経新聞（東京23区版・朝刊）に掲載されました</li>
-      </ul></div>
-      <div class="ncol"><div class="nh">ブログ</div><ul>
-        <li class="draft" style="padding:16px;text-align:left;font-size:12.5px">【下書き】女性活躍.jpのブログ記事を公開したら、ここに新着を表示します。</li>
-      </ul></div>
-    </div>
-    <ul class="nlist" style="margin-top:28px">
+    <ul class="nlist">
       <li><time>2026.12.03</time><span class="cat">活動報告</span><a href="#">法政スタートアップ会 活動報告会・懇親会</a></li>
+      <li><time>2026.11.30</time><span class="cat">メディア</span><a href="https://t-smeca.net/202612_jyosai03/">TOKYO SMECAニュース デジタルに掲載されました</a></li>
+      <li><time>2026.11.27</time><span class="cat">登壇</span><span>女性起業ゼミ卒業生限定交流会 全体進行（TOKYO創業ステーション）</span></li>
       <li><time>2026.08.26</time><span class="cat">お知らせ</span><a href="#">東京都「女性の活躍推進に向けた職場環境改善プロジェクト」専門家として企業支援を担当しています</a></li>
       <li><time>2026.04</time><span class="cat">お知らせ</span><a href="https://www.im.i.hosei.ac.jp/im/professor/">法政大学大学院 兼任教員を拝命しました</a></li>
     </ul>
