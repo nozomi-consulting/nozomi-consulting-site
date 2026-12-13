@@ -26,12 +26,21 @@ def scope_sel(sel):
             out.append(f'{P} {s}')
     return ', '.join(out)
 
+def imp(content):
+    decls = tinycss2.parse_declaration_list(content, skip_comments=True, skip_whitespace=True)
+    out = []
+    for d in decls:
+        if d.type != 'declaration':
+            continue
+        out.append(f"{d.name}:{tinycss2.serialize(d.value).strip()}!important")
+    return ';'.join(out)
+
 def scope_rules(rules):
     res = []
     for r in rules:
         if r.type == 'qualified-rule':
             sel = tinycss2.serialize(r.prelude)
-            res.append(scope_sel(sel) + '{' + tinycss2.serialize(r.content) + '}')
+            res.append(scope_sel(sel) + '{' + imp(r.content) + '}')
         elif r.type == 'at-rule':
             kw = r.lower_at_keyword
             pre = tinycss2.serialize(r.prelude)
@@ -42,13 +51,13 @@ def scope_rules(rules):
                 res.append(tinycss2.serialize([r]))
     return res
 
-css = ''
+css = f'{P} .btn{{background:transparent!important;border-radius:0!important;box-shadow:none!important;text-shadow:none!important;line-height:1.5!important;height:auto!important;min-width:0!important}}{P} a:hover,{P} a:focus{{text-decoration:none!important}}\n'
 for st in styles:
     rules = tinycss2.parse_stylesheet(st, skip_comments=True, skip_whitespace=True)
     css += ''.join(scope_rules(rules)) + '\n'
 
 # peraichi-specific tweaks
-css += f'''
+tw = f'''
 {P}{{font-family:"Noto Sans JP",sans-serif;color:#222832;line-height:1.85;font-size:15.5px;letter-spacing:.03em;text-align:left}}
 {P} header{{position:relative}}
 {P} img{{height:auto}}
@@ -60,6 +69,7 @@ css += f'''
 {P} .pdfband p{{margin:0;color:rgba(255,255,255,.88)}}
 {P} .pdfband .btn{{border:2px solid #fff;color:#fff}}
 '''
+css += ''.join(scope_rules(tinycss2.parse_stylesheet(tw.replace(P+' ',''), skip_comments=True, skip_whitespace=True)))
 
 # remove footer & our contact section, replace with pdf band
 body = re.sub(r'<footer>.*?</footer>', '', body, flags=re.S)
@@ -77,6 +87,7 @@ body = body.replace(m.group(0), m.group(2) + '\n    ' + m.group(1))
 # asset urls
 body = body.replace('src="img/', f'src="{CDN}img/').replace('url(img/', f'url({CDN}img/')
 css = css.replace('url(img/', f'url({CDN}img/')
+body = re.sub(r'style="background-image:([^"]*)"', r'style="background-image:\1 !important"', body)
 body = body.replace('href="docs/', f'href="{CDN}docs/')
 assert 'onclick' not in body and 'url(img/' not in css and 'src="img/' not in body
 
