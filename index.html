@@ -314,7 +314,7 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
 .ach h3{font-size:15px;font-weight:700;color:var(--navy);margin:0 0 12px;padding-left:12px;border-left:4px solid var(--yellow);line-height:1.4}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
 .chips span{background:var(--bg);padding:7px 13px;font-size:13.5px;font-weight:500}
-.fig{display:flex;gap:36px;margin-bottom:30px}
+.fig{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;margin-bottom:30px}
 .fig .n{font-size:36px;color:var(--navy);line-height:1}
 .fig .n small{font-family:"Noto Sans JP";font-size:13px;font-weight:700;margin-left:3px}
 .fig .l{font-size:13px;color:var(--sub);margin-top:6px}
@@ -327,7 +327,7 @@ details.more summary::-webkit-details-marker{display:none}
 details.more summary:after{content:" ＋"}
 details.more[open] summary:after{content:" －"}
 details.more ul{list-style:none;margin-top:12px;font-size:13px;color:var(--sub);line-height:1.9;max-height:360px;overflow:auto;padding-right:8px}
-@media(max-width:900px){.ach .grid{grid-template-columns:1fr;gap:32px}.fig{gap:24px;flex-wrap:wrap}}
+@media(max-width:900px){.ach .grid{grid-template-columns:1fr;gap:32px}.fig{gap:16px 20px}}
 </style>
 <section class="ach" id="achievements">
   <div class="wrap">
@@ -340,10 +340,18 @@ details.more ul{list-style:none;margin-top:12px;font-size:13px;color:var(--sub);
         <figure class="wide"><img src="img/seminar-group.jpg" alt="スタートアップの起業家や支援者が集まる交流会の集合写真"><figcaption>スタートアップの起業家や支援者が集まる交流会</figcaption></figure>
       </div>
       <div>
+        <h3>支援の実績</h3>
+        <div class="fig">
+          <div><div class="n num">1,700<small>社</small></div><div class="l">これまでの支援企業数</div></div>
+          <div><div class="n num">200<small>件以上</small></div><div class="l">年間の起業・経営相談</div></div>
+          <div><div class="n num">100<small>回以上</small></div><div class="l">セミナー・研修の登壇</div></div>
+          <div><div class="n num">15<small>億円以上</small></div><div class="l">資金調達支援（累計）</div></div>
+          <div><div class="n num">50<small>社以上</small></div><div class="l">経営革新計画の策定支援</div></div>
+          <div><div class="n num">100<small>名以上</small></div><div class="l">インキュベーション施設での起業家の伴走支援</div></div>
+          <div><div class="n num">1,000<small>人以上</small></div><div class="l">女性の相談・セミナー受講</div></div>
+        </div>
         <h3>主な取引先・登壇先</h3>
         <div class="chips"><span>東京都</span><span>東京都中小企業振興公社（TOKYO創業ステーション）</span><span>東京商工会議所</span><span>神奈川産業振興センター</span><span>横浜企業経営支援財団</span><span>相模原市産業振興財団</span><span>大田区産業振興財団</span><span>法政大学経営大学院</span><span>学習院さくらアカデミー</span><span>東京都中小企業診断士協会</span><span>東証プライム・スタンダード上場企業</span></div>
-        <h3>支援の実績</h3>
-        <div class="fig"><div><div class="n num">50<small>社以上</small></div><div class="l">経営革新計画の策定支援</div></div><div><div class="n num">100<small>名以上</small></div><div class="l">インキュベーション施設での起業家の伴走支援</div></div><div><div class="n num">1,000<small>人以上</small></div><div class="l">女性の相談・セミナー受講</div></div></div>
         <h3>受賞・メディア掲載</h3>
         <div class="chips"><span>中小企業診断協会「中小企業診断士の仕事」PR動画コンテスト 優秀賞（2019年）</span><span>産経新聞</span><span>TOKYO SMECAニュース</span><span>日本中小企業診断士協会連合会</span></div>
         <h3>代表的な登壇</h3>
