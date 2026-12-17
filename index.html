@@ -34,6 +34,7 @@ section{padding:100px 0}
 .btn.ol:hover{background:var(--navy);color:#fff}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media(max-width:900px){body{font-size:15px}.sp{display:inline}.pc{display:none}section{padding:72px 0}.wrap{padding:0 18px}.hd{margin-bottom:34px}.hd h2{font-size:25px}}
+h1,h2,h3,h4{text-wrap:balance}p,li{text-wrap:pretty}
 </style>
 </head>
 <body>
@@ -185,6 +186,12 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
 .scard ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 24px;border-top:1px solid var(--line)}
 .scard li{font-size:14.5px;padding:11px 0 11px 20px;border-bottom:1px solid var(--line);position:relative}
 .scard li:before{content:"";position:absolute;left:2px;top:20px;width:8px;height:8px;background:var(--yellow)}
+.scard details.more{border-top:1px solid var(--line)}
+.scard details.more summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:13px 2px;font-size:14px;font-weight:700;color:var(--blue)}
+.scard details.more summary::-webkit-details-marker{display:none}
+.scard details.more summary:after{content:"＋";font-weight:400;font-size:18px;line-height:1}
+.scard details.more[open] summary:after{content:"－"}
+.scard details.more ul{border-top:0}
 .scard .links{display:flex;gap:24px;flex-wrap:wrap;margin-top:24px}
 .scard .links a{font-weight:700;font-size:14.5px;color:var(--navy);border-bottom:2px solid var(--yellow);padding-bottom:3px}
 .jk{display:grid;grid-template-columns:200px 1fr auto;gap:28px;align-items:center;background:#fbf2f6;padding:24px 30px;margin-top:8px}
@@ -202,8 +209,9 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
     <div class="scard" id="s1">
       <div class="ph" style="background-image:url(img/facilitation.jpg)"></div>
       <div class="body">
-        <span class="no">01</span><h3>新規事業・新商品の立ち上げ支援</h3>
-        <p class="catch">アイデアを、選ばれる商品・サービスと事業計画に。</p>
+        <span class="no">01</span><h3>新規事業・新商品の<br class="sp">立ち上げ支援</h3>
+        <p class="catch">アイデアを、<br class="sp">選ばれる商品・サービスと事業計画に。</p>
+        <details class="more"><summary>支援内容を見る</summary>
         <ul>
           <li>アイデアの整理・ターゲットの明確化</li>
           <li>商品・サービスのコンセプトづくり</li>
@@ -212,6 +220,7 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
           <li>資金調達・ビジネスプランコンテストに向けた計画づくり</li>
           <li>実行体制・スケジュールの構築</li>
         </ul>
+        </details>
         <div class="links"><a href="#contact">立ち上げ支援のご相談</a></div>
       </div>
     </div>
@@ -221,6 +230,7 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
       <div class="body">
         <span class="no">02</span><h3>営業・販促支援</h3>
         <p class="catch">強みが伝わる売り方で、販路を広げる。</p>
+        <details class="more"><summary>支援内容を見る</summary>
         <ul>
           <li>強み・提供価値の整理</li>
           <li>販路開拓の戦略づくり</li>
@@ -229,6 +239,7 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
           <li>ブランディング・見せ方の改善</li>
           <li>ホームページ・チラシの改善</li>
         </ul>
+        </details>
         <div class="links"><a href="#contact">営業・販促のご相談</a></div>
       </div>
     </div>
@@ -238,6 +249,7 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
       <div class="body">
         <span class="no">03</span><h3>セミナー・研修</h3>
         <p class="catch">自治体・支援機関・企業の主催で、起業を目指す方や経営者向けのセミナー・研修を行っています。</p>
+        <details class="more"><summary>主なテーマを見る</summary>
         <ul>
           <li>創業・起業</li>
           <li>事業計画づくり</li>
@@ -245,6 +257,7 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
           <li>販路開拓・営業</li>
           <li>プレゼン・伝え方</li>
                   </ul>
+        </details>
         <div class="links"><a href="#contact">講師のご依頼</a><a href="https://xn--vusw9m87l4o6a.jp/#nzjk-seminar">女性活躍セミナー・研修</a></div>
       </div>
     </div>
@@ -270,9 +283,9 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
 </style>
 <section class="str" id="strengths">
   <div class="wrap">
-    <div class="hd"><span class="en">Strengths</span><h2>のぞみコンサルティングの強み</h2></div>
+    <div class="hd"><span class="en">Strengths</span><h2>のぞみコンサルティングの<br class="sp">強み</h2></div>
     <div class="sgrid">
-      <div class="sg"><span class="n num">01</span><h3>営業・マーケティングの<br class="pc">現場経験</h3><p>代表の廣野は前職で、中小企業の経営者に向けたコンサルティング営業とマーケティングに9年間携わり、3,000人を超える社長と向き合い、社長賞も受賞。形のないサービスの価値を届けてきた経験から、選ばれる見せ方・売り方をご提案します。</p></div>
+      <div class="sg"><span class="n num">01</span><h3>営業・マーケティングの<br>現場経験</h3><p>代表の廣野は前職で、中小企業の経営者に向けたコンサルティング営業とマーケティングに9年間携わり、3,000人を超える社長と向き合い、社長賞も受賞。形のないサービスの価値を届けてきた経験から、選ばれる見せ方・売り方をご提案します。</p></div>
       <div class="sg"><span class="n num">02</span><h3>事業の魅力を言葉にし、<br class="pc">心を動かす「伝える力」</h3><p>事業の魅力と必要性を、金融機関や審査員、取引先に伝わる形に整理します。融資や補助金などの資金調達、ビジネスプランコンテストの場面で、数多くの事業計画書・プレゼン資料づくりを支援してきました。</p></div>
       <div class="sg"><span class="n num">03</span><h3>専門家・支援者とつながり、<br class="pc">実行まで伴走</h3><p>計画をつくって終わりではなく、実行まで伴走します。士業などの専門家、起業家や企業の支援者、大学・教育機関とのネットワークを活かし、新しい挑戦の実現と成長を後押しします。</p></div>
     </div>
