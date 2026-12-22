@@ -683,7 +683,7 @@ header nav .cta:hover{background:var(--ink);color:#fff}
 .hero2 .facts b{display:block;font-family:Jost,sans-serif;font-weight:300;font-size:30px;color:var(--ink);letter-spacing:.01em;line-height:1.25}
 .hero2 .facts b small{font-family:"Noto Sans JP",sans-serif;font-size:11.5px;font-weight:500;margin-left:2px}
 .hero2 .h-ph{position:relative}
-.hero2 .img{aspect-ratio:1/1;background:url(img/hero-team.jpg) 66% 34%/cover;border-radius:50%}
+.hero2 .img{aspect-ratio:1/1;background:url(img/hero-team.jpg) 31% 0/cover;border-radius:50%}
 .hero2 .h-ph:after{content:"";position:absolute;right:-4%;bottom:2%;width:26%;aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,#ffd3c2,#ffe7a3);z-index:-1}
 .hero2 .h-ph{z-index:0}
 .hero2 .spark{position:absolute;left:-22px;top:8%;width:92px;height:92px;border-radius:50%;background:#fff;box-shadow:0 12px 30px rgba(0,0,0,.08);display:grid;place-items:center}
@@ -736,13 +736,19 @@ header nav .cta:hover{background:var(--ink);color:#fff}
 .phil{border-radius:20px}
 .logo-mind{border:0;border-radius:24px;background:var(--bg)}
 /* contact & footer */
-.contact{background:var(--ink)}
-.contact .hd{border-top-color:rgba(255,255,255,.6)}
-.contact .hd .en{color:#fff}
-.dl{border-radius:20px}
-.form{border-radius:20px}
+.contact{background:linear-gradient(160deg,#fdebe2 0%,#fdf3e6 55%,#faf8f5 100%);color:var(--ink)}
+.contact .hd{border-top-color:var(--ink)}
+.contact .hd .en{color:var(--ink)}
+.contact .hd h2{color:var(--ink)}
+.contact .hd p{color:var(--sub)}
+.dl{border:0;background:rgba(255,255,255,.7);border-radius:20px}
+.dl p{color:var(--ink)}
+.dl .btn{border:1.5px solid var(--ink);color:var(--ink);background:transparent}
+.form{border-radius:20px;box-shadow:0 20px 50px rgba(228,87,61,.08)}
 .form label i{background:var(--blue);color:#fff;border-radius:4px}
-footer{background:#14161c}
+footer{background:#f1ebe4;color:var(--sub);border-top:1px solid var(--line)}
+footer b{color:var(--ink)}
+footer a{color:var(--sub)}
 @media(max-width:900px){section{padding:76px 0}.hd .en{font-size:38px}.hd{gap:12px}}
 </style>
 </body>
