@@ -7,7 +7,7 @@
 <meta name="description" content="のぞみコンサルティング株式会社は、中小企業の新規事業・新商品の立ち上げ、営業・販促、セミナー・研修を支援する経営コンサルティング会社です。年間200件以上の起業・経営相談、セミナー・研修の登壇100回以上。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#13284a;--navy2:#1f3c6b;--blue:#2c62a8;--yellow:#f2b632;--ylt:#fff4d6;--ink:#222832;--sub:#5a6270;--line:#e1e6ee;--bg:#f4f6f9;--sky:#eaf1f9}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -129,29 +129,27 @@ header nav .cta:hover{background:var(--navy2);color:#fff}
 @media(max-width:900px){.hero .bg{width:auto;right:auto}.hero .bg:before{display:none}}
 
 </style>
-<section class="hero" aria-label="トップ">
-  <div class="bg" role="img" aria-label="成果を喜び合うチーム"></div>
-  <div class="in">
-    <div class="card">
+<section class="hero2" aria-label="トップ">
+  <div class="wrap">
+    <div class="h-txt">
       <p class="eyebrow">Nozomi Consulting</p>
       <p class="sub">中小企業の新しい挑戦を応援します。</p>
-      <h1><span class="nw">新しい商品・<br class="sp">サービスを、</span><br><em>“売れる事業”</em>に。</h1>
+      <h1>新しい商品・<br>サービスを、<br><em>“売れる事業”</em>に。</h1>
       <p class="lead">新規事業・新商品の立ち上げから、営業・販促まで。<br class="pc">アイデアが事業として形になるまで伴走します。</p>
       <div class="btns">
         <a class="btn pri" href="#contact">ご相談・お問い合わせ</a>
         <a class="btn ol" href="#seminar">セミナー・研修のご依頼</a>
       </div>
+      <div class="facts">
+        <div><b>1,700<small>件以上</small></b>これまでの支援件数</div>
+        <div><b>200<small>件以上</small></b>年間の起業・経営相談</div>
+        <div><b>100<small>回以上</small></b>セミナー・研修の登壇</div>
+        <div><b>15<small>億円以上</small></b>資金調達支援</div>
+      </div>
     </div>
+    <div class="h-ph"><div class="img" role="img" aria-label="成果を喜び合うチーム"></div></div>
   </div>
 </section>
-<div class="stats">
-  <div class="in">
-    <div class="s"><div class="n num">1,700<small>件以上</small></div><div class="l">これまでの支援件数</div></div>
-    <div class="s"><div class="n num">200<small>件以上</small></div><div class="l">年間の起業・経営相談</div></div>
-    <div class="s"><div class="n num">100<small>回以上</small></div><div class="l">セミナー・研修の登壇</div></div>
-    <div class="s"><div class="n num">15<small>億円以上</small></div><div class="l">資金調達支援（累計）</div></div>
-  </div>
-</div>
 
 <style>
 .problems{background:var(--bg)}
@@ -647,5 +645,105 @@ footer .lk{display:flex;gap:20px;flex-wrap:wrap}
     <div>© のぞみコンサルティング株式会社</div>
   </div>
 </footer>
+<style>
+/* ===== Design A: white × curve + editorial ===== */
+:root{--navy:#1f2430;--navy2:#000;--ink:#1f2430;--blue:#e4573d;--yellow:#e4573d;--ylt:#ffeadf;--sub:#6b7280;--line:#ebe8e3;--bg:#faf8f5;--sky:#f7f1ec}
+body{letter-spacing:.04em}
+section{padding:110px 0}
+/* header */
+header{background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:0}
+header nav a:hover{color:var(--blue)}
+header nav .cta{background:transparent;color:var(--ink);border:1px solid var(--ink);border-radius:99px;padding:9px 20px}
+header nav .cta:hover{background:var(--ink);color:#fff}
+/* section head: big english + rule */
+.hd{border-top:1px solid var(--ink);padding-top:22px;display:flex;align-items:baseline;gap:22px;flex-wrap:wrap}
+.hd.c{text-align:left}
+.hd .en{font-family:Jost,sans-serif;font-weight:300;font-size:52px;color:var(--ink);letter-spacing:.01em;text-transform:none;line-height:1}
+.hd h2{font-size:19px;margin-top:0;color:var(--ink)}
+.hd p{flex-basis:100%;margin-top:6px}
+.hd p.intro{margin-top:6px}
+/* buttons */
+.btn{border-radius:99px;font-size:14px;padding:16px 28px}
+.btn:after{content:"→";transition:.2s}
+.btn:hover:after{transform:translateX(3px)}
+.btn.pri{background:var(--ink);color:#fff}.btn.pri:hover{background:#000}
+.btn.ol{border:1px solid #cfd3da;color:var(--ink);padding:16px 28px}.btn.ol:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* hero */
+.hero2{padding:56px 0 110px;overflow:hidden}
+.hero2 .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;max-width:1200px}
+.hero2 .eyebrow{display:flex;align-items:center;gap:12px;font-family:Jost,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--blue)}
+.hero2 .eyebrow:before{content:"";width:34px;height:1px;background:var(--blue)}
+.hero2 .sub{font-size:14px;font-weight:700;margin-top:10px;letter-spacing:.1em}
+.hero2 h1{font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:clamp(34px,4.2vw,56px);line-height:1.38;margin:18px 0 24px;letter-spacing:.06em}
+.hero2 h1 em{font-style:normal;position:relative;white-space:nowrap;z-index:0}
+.hero2 h1 em:after{content:"";position:absolute;left:-4px;right:-4px;bottom:.08em;height:.32em;background:linear-gradient(90deg,#ffd3c2,#ffe7a3);z-index:-1;border-radius:3px}
+.hero2 .lead{color:var(--sub);font-size:15px}
+.hero2 .btns{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.hero2 .facts{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:30px;margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:12px;color:var(--sub);line-height:1.6}
+.hero2 .facts b{display:block;font-family:Jost,sans-serif;font-weight:300;font-size:30px;color:var(--ink);letter-spacing:.01em;line-height:1.25}
+.hero2 .facts b small{font-family:"Noto Sans JP",sans-serif;font-size:11.5px;font-weight:500;margin-left:2px}
+.hero2 .h-ph{position:relative}
+.hero2 .img{aspect-ratio:1/1;background:url(img/hero-team.jpg) 66% 34%/cover;border-radius:50%}
+.hero2 .h-ph:after{content:"";position:absolute;right:-4%;bottom:2%;width:26%;aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,#ffd3c2,#ffe7a3);z-index:-1}
+.hero2 .h-ph{z-index:0}
+.hero2 .spark{position:absolute;left:-22px;top:8%;width:92px;height:92px;border-radius:50%;background:#fff;box-shadow:0 12px 30px rgba(0,0,0,.08);display:grid;place-items:center}
+.hero2 .spark img{width:52px}
+@media(max-width:1100px){.hero2 .facts{grid-template-columns:repeat(2,auto);gap:18px 34px}}
+@media(max-width:900px){.hero2{padding:20px 0 72px}.hero2 .wrap{grid-template-columns:1fr;gap:26px}.hero2 .h-ph{order:-1;width:88%;margin:0 auto}.hero2 .spark{width:66px;height:66px;left:-8px}.hero2 .spark img{width:38px}.hero2 h1{font-size:33px}.hero2 .btns{flex-direction:column}.hero2 .facts b{font-size:26px}}
+@media(prefers-reduced-motion:reduce){.hero2 .img{animation:none}}
+/* problems */
+.problems{background:var(--bg)}
+.pcard{border-top:0;border-radius:20px;padding:34px 30px}
+.pclose mark{background:linear-gradient(transparent 62%,#ffe3d6 62%)}
+/* services */
+.svc{background:#fff}
+.scard{border:0;border-radius:24px;overflow:hidden;background:var(--bg)}
+.scard .ph{border-radius:0}
+.scard .no{color:var(--blue);letter-spacing:.15em}
+.scard li:before{border-radius:50%;width:6px;height:6px;top:21px;background:var(--blue)}
+.scard details.more summary{color:var(--ink)}
+.scard .links a{border-bottom:1px solid var(--blue)}
+.jk{border-radius:24px}
+/* strengths */
+.str{background:var(--bg);color:var(--ink)}
+.str .hd .en{color:var(--ink)}
+.str .hd h2{color:var(--ink)}
+.sgrid .sg{background:#fff;border-radius:20px;border:0!important}
+.sgrid .sg .n{color:var(--blue)}
+.sgrid .sg h3{color:var(--ink)}
+.sgrid .sg p{color:var(--sub)}
+/* cases */
+.case{border:0;border-radius:20px;overflow:hidden;background:var(--bg)}
+.case .top{background:transparent;padding-bottom:4px}
+.case .res p{border-top:1px solid var(--blue)}
+/* achievements */
+.ach figure img{border-radius:16px}
+.ach h3{border-left:0;padding-left:0;font-family:Jost,"Noto Sans JP",sans-serif;letter-spacing:.08em}
+.ach h3:before{content:"";display:inline-block;width:18px;height:1px;background:var(--blue);vertical-align:middle;margin-right:10px}
+.fig .n{font-family:Jost,sans-serif;font-weight:300;font-size:36px}
+.chips span{border-radius:99px;background:var(--bg)}
+/* profile */
+.profile .pic img{border-radius:24px}
+.tl li:before{border-radius:50%;background:var(--blue)}
+.quals{border-radius:16px}
+.quals li:before{border-radius:50%;background:var(--blue)}
+/* flow */
+.steps li{border-radius:20px}
+/* news */
+.nlist{background:transparent}
+.nlist .cat{border-radius:99px;background:#fff;border:1px solid var(--line)}
+/* company */
+.phil{border-radius:20px}
+.logo-mind{border:0;border-radius:24px;background:var(--bg)}
+/* contact & footer */
+.contact{background:var(--ink)}
+.contact .hd{border-top-color:rgba(255,255,255,.6)}
+.contact .hd .en{color:#fff}
+.dl{border-radius:20px}
+.form{border-radius:20px}
+.form label i{background:var(--blue);color:#fff;border-radius:4px}
+footer{background:#14161c}
+@media(max-width:900px){section{padding:76px 0}.hd .en{font-size:38px}.hd{gap:12px}}
+</style>
 </body>
 </html>
